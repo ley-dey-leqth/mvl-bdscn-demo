@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>KCN Số 10 Hưng Yên — Chi tiết dự án | MaiVietLand</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root {
+    --do:#B32B2F; --dam:#8E1F23; --do-n:#fbeeee;
+    --chu:#1d1d1f; --nhat:#6e6e73; --vien:#e8e2e2; --nen:#f5f5f5;
+    --xanh:#1f8a4c; --xanh-n:#e3f5ea; --vang:#E7C873; --xam:#a6abb3;
+  }
+  body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size:14px; line-height:1.55; background:#ffffff; color:var(--chu); scroll-behavior:smooth; }
+  html { scroll-behavior:smooth; scroll-padding-top:132px; }
+  .brand { color:var(--do); } .bg-brand { background:var(--do); }
+  .sec-title { font-size:20px; font-weight:800; text-transform:uppercase; letter-spacing:.01em; color:var(--chu); }
+  .sec-title em { font-style:normal; color:var(--do); }
+  .navlink { padding:0 12px; border-bottom:2px solid transparent; color:var(--nhat); font-weight:600; font-size:12.5px; }
+  .navlink.active { color:var(--do); border-bottom-color:var(--do); background:var(--do-n); }
+  .card { background:#fff; border:1px solid var(--vien); border-radius:10px; }
+  .acc-head { display:flex; align-items:center; justify-content:space-between; padding:14px 18px; cursor:pointer; border-bottom:1px solid #f2eded; }
+  .acc-dot { width:8px; height:8px; border-radius:50%; background:var(--do); display:inline-block; margin-right:8px; }
+  .lot { cursor:pointer; transition:all .15s; stroke:#fff; stroke-width:1.5; }
+  .lot:hover { filter:brightness(1.06); stroke:#1d1d1f; stroke-width:2.5; }
+  .lot.selected { stroke:#B32B2F; stroke-width:3.5; }
+  .lot.dim { opacity:.18; }
+  .chip.on { background:var(--do-n); color:var(--do); border-color:#efcfcf; }
+  .locked { filter: blur(5px); user-select:none; }
+  ::-webkit-scrollbar { width:7px; height:7px } ::-webkit-scrollbar-thumb { background:#d4cece; border-radius:8px }
+</style>
+</head>
+<body>
+
+<!-- ============ FLOATING WHITE PILL HEADER (GIỐNG BĐS THƯƠNG MẠI) ============ -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-[#e8e2e2]">
+  <div class="max-w-[1280px] mx-auto px-4 pt-2 pb-2">
+    <div class="h-[54px] bg-white border border-[#e8e2e2] rounded-[10px] shadow-[0_3px_14px_rgba(0,0,0,0.06)] flex items-center justify-between overflow-hidden">
+      <a href="#" class="h-full px-4 pr-8 flex items-center gap-2" style="background:linear-gradient(115deg,#fff 78%,#f3e6e6 78%)">
+        <span class="w-7 h-7 rounded-[6px] bg-[#B32B2F] text-white font-extrabold flex items-center justify-center text-[11px]">MV</span>
+        <span class="font-extrabold text-xs tracking-wide text-[#1d1d1f]">MAI VIỆT LAND</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-5 text-[11.5px] font-bold uppercase tracking-[0.03em] text-[#333333]">
+        <a href="#" class="hover:text-[#B32B2F]">Bảng hàng</a>
+        <a href="#" class="hover:text-[#B32B2F]">BĐS Cao tầng</a>
+        <a href="#" class="hover:text-[#B32B2F]">BĐS Thấp tầng</a>
+        <a href="#" class="text-[#B32B2F]">BĐS Khu công nghiệp</a>
+        <a href="#" class="hover:text-[#B32B2F]">So sánh sản phẩm</a>
+      </nav>
+
+      <div class="flex items-center h-full gap-2 pl-2">
+        <div class="flex bg-[#f5f5f5] border border-[#e8e2e2] rounded-md p-0.5 text-[11px] font-bold" id="langSwitch">
+          <button data-lang="vi" class="px-2 py-0.5 rounded bg-white text-[#1d1d1f] shadow-sm">VI</button>
+          <button data-lang="en" class="px-2 py-0.5 rounded text-[#6e6e73]">EN</button>
+          <button data-lang="ko" class="px-2 py-0.5 rounded text-[#6e6e73]">KO</button>
+          <button data-lang="zh" class="px-2 py-0.5 rounded text-[#6e6e73]">ZH</button>
+        </div>
+        <button id="loginBtn" onclick="toggleLogin()" class="hidden sm:inline-flex text-[11px] font-bold px-2.5 py-1.5 rounded-md border border-[#e8e2e2] text-[#333333] hover:bg-[#f5f5f5]">Đăng nhập</button>
+        <a href="#tu-van" class="h-full px-5 pl-7 flex items-center text-[11.5px] font-bold uppercase tracking-[0.03em] text-white whitespace-nowrap" style="background:linear-gradient(115deg,transparent 14px,#8E1F23 14px)">
+          Đăng ký tư vấn
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO BANNER ============ -->
+<section class="relative h-[300px] md:h-[360px] bg-[#3a2a22] overflow-hidden">
+  <img src="assets/kcn10/lot_cn92.jpg" alt="KCN Số 10 Hưng Yên" class="w-full h-full object-cover object-center" />
+  <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/15"></div>
+</section>
+
+<!-- ============ THẺ DỰ ÁN TRÀN LÊN HERO (GIỐNG LEGACY 89) ============ -->
+<div class="max-w-[1280px] mx-auto px-4 relative z-10 -mt-20">
+  <div class="card shadow-[0_10px_30px_rgba(0,0,0,0.08)] grid grid-cols-1 lg:grid-cols-12 overflow-hidden">
+    <!-- Trái: Tên dự án, vị trí, mô tả, chia sẻ -->
+    <div class="lg:col-span-8 p-6 md:p-7">
+      <div class="flex flex-wrap items-center gap-2 mb-2 text-[11px] font-bold">
+        <span class="px-2 py-0.5 rounded bg-[#e3f5ea] text-[#1f8a4c]">Đang mở bán</span>
+        <span class="px-2 py-0.5 rounded bg-[#fbeeee] text-[#B32B2F]">BĐS Công nghiệp</span>
+        <span class="text-[#6e6e73] font-normal">Cập nhật: Tháng 11/2026</span>
+      </div>
+      <h1 class="text-2xl md:text-[32px] font-extrabold text-[#B32B2F] tracking-tight leading-tight" data-i18n="hero_title">KCN SỐ 10 – HƯNG YÊN</h1>
+      <div class="mt-2 flex items-center gap-1.5 text-xs font-semibold text-[#1d1d1f]">
+        <span class="text-[#B32B2F]">📍</span>
+        <span>Tỉnh Hưng Yên · Đường tránh Quang Vinh & Trục Tân Phúc – Võng Phan</span>
+      </div>
+      <p class="mt-2.5 text-[13.5px] text-[#444444] leading-relaxed">
+        Khu công nghiệp Số 10 Hưng Yên có quy mô 199,62 ha định hướng KCN công nghệ cao (tối thiểu 30% diện tích cho công nghệ cao, R&D), sở hữu hạ tầng đồng bộ 2 nguồn điện 110 kV, trạm xử lý nước thải 8.000 m³/ngày đêm, đê bao phòng lụt 3 lớp và khu dịch vụ – lưu trú 18,76 ha.
+      </p>
+      <div class="mt-4 flex items-center gap-2.5">
+        <button onclick="navigator.clipboard?.writeText(location.href); alert('Đã sao chép liên kết dự án!')" class="px-3.5 py-1.5 rounded-[7px] bg-[#B32B2F] text-white text-xs font-bold flex items-center gap-1.5">
+          <span>↗</span> Chia sẻ
+        </button>
+        <button onclick="this.classList.toggle('text-[#B32B2F]')" class="w-8 h-8 rounded-[7px] border border-[#e8e2e2] text-[#6e6e73] flex items-center justify-center font-bold" title="Lưu quan tâm">☆</button>
+      </div>
+    </div>
+
+    <!-- Phải: 3 thông số key kèm icon hồng nhạt (giống Legacy 89) -->
+    <div class="lg:col-span-4 p-6 md:p-7 border-t lg:border-t-0 lg:border-l border-[#e8e2e2] flex flex-col justify-center space-y-4 bg-[#fafafa]">
+      <div class="flex items-start gap-3">
+        <div class="w-9 h-9 rounded-full bg-[#fbeeee] text-[#B32B2F] flex items-center justify-center text-sm shrink-0">🏢</div>
+        <div>
+          <div class="text-[11px] text-[#6e6e73]">Chủ đầu tư</div>
+          <div class="text-sm font-bold text-[#1d1d1f]">Công ty TNHH ĐT PT Công nghiệp Quang Vinh</div>
+        </div>
+      </div>
+      <div class="flex items-start gap-3">
+        <div class="w-9 h-9 rounded-full bg-[#fbeeee] text-[#B32B2F] flex items-center justify-center text-sm shrink-0">📐</div>
+        <div>
+          <div class="text-[11px] text-[#6e6e73]">Quy mô dự án</div>
+          <div class="text-sm font-bold text-[#1d1d1f]">199,62 ha (Đất DV: 18,76 ha)</div>
+        </div>
+      </div>
+      <div class="flex items-start gap-3">
+        <div class="w-9 h-9 rounded-full bg-[#fbeeee] text-[#B32B2F] flex items-center justify-center text-sm shrink-0">💰</div>
+        <div>
+          <div class="text-[11px] text-[#6e6e73] flex items-center gap-2">
+            <span>Giá chào thuê & Diện tích lô</span>
+            <span class="px-1.5 py-0.5 rounded bg-[#f5f5f5] border border-[#e8e2e2] text-[10px] font-bold text-[#1d1d1f]">Tỷ giá 28/12/2026: 1 USD = 25.400 VNĐ</span>
+          </div>
+          <div class="text-sm font-bold text-[#B32B2F] flex flex-wrap items-center gap-2">
+            <span id="heroPriceText">Từ 125 USD/m² (~3,18 Tr đ/m²)</span>
+            <span class="text-[#1d1d1f] font-semibold">· Lô từ 6.000 m²</span>
+            <span class="inline-flex bg-[#f5f5f5] p-0.5 rounded-[6px] border border-[#e8e2e2] text-[10px] font-bold" id="fxSwitch">
+              <button onclick="setFxMode('both', this)" class="px-1.5 py-0.5 rounded bg-white text-[#B32B2F] shadow-sm">USD + VNĐ</button>
+              <button onclick="setFxMode('usd', this)" class="px-1.5 py-0.5 rounded text-[#6e6e73]">USD</button>
+              <button onclick="setFxMode('vnd', this)" class="px-1.5 py-0.5 rounded text-[#6e6e73]">VNĐ</button>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BENTO GALLERY 5 ẢNH (1 LỚN TRÁI + 4 NHỎ PHẢI, Ô CUỐI +5 — GIỐNG LEGACY 89) -->
+  <div class="mt-4 grid grid-cols-1 md:grid-cols-12 gap-2.5">
+    <div class="md:col-span-6 h-[240px] md:h-[290px] rounded-[10px] overflow-hidden border border-[#e8e2e2]">
+      <img src="assets/kcn10/lot_cn92.jpg" alt="Phối cảnh KCN Số 10" class="w-full h-full object-cover" />
+    </div>
+    <div class="md:col-span-6 grid grid-cols-2 gap-2.5 h-[240px] md:h-[290px]">
+      <div class="rounded-[10px] overflow-hidden border border-[#e8e2e2]"><img src="assets/kcn10/lot_cn21.jpg" class="w-full h-full object-cover" /></div>
+      <div class="rounded-[10px] overflow-hidden border border-[#e8e2e2]"><img src="assets/kcn10/lot_cn92.jpg" class="w-full h-full object-cover object-bottom" /></div>
+      <div class="rounded-[10px] overflow-hidden border border-[#e8e2e2]"><img src="assets/kcn10/lot_cn21.jpg" class="w-full h-full object-cover object-bottom" /></div>
+      <div onclick="document.getElementById('phan-khu').scrollIntoView({behavior:'smooth'})" class="cursor-pointer relative rounded-[10px] overflow-hidden border border-[#e8e2e2]">
+        <img src="assets/kcn10/lot_cn92.jpg" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-black/55 flex items-center justify-center text-white text-2xl font-extrabold">+5</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ STICKY SECTION ANCHOR BAR (GIỐNG LEGACY 89) ============ -->
+<div class="sticky top-[71px] z-30 bg-white border-y border-[#e8e2e2] mt-5">
+  <div class="max-w-[1280px] mx-auto px-4 flex gap-1 overflow-x-auto h-11 items-stretch" id="secNav">
+    <a href="#phap-ly" class="navlink flex items-center whitespace-nowrap font-bold text-[#B32B2F]" data-i18n="nav_legal">Pháp lý</a>
+    <a href="#tong-quan" class="navlink flex items-center whitespace-nowrap" data-i18n="nav_overview">Tổng quan</a>
+    <a href="#ha-tang" class="navlink flex items-center whitespace-nowrap" data-i18n="nav_infra">Hạ tầng kỹ thuật</a>
+    <a href="#nganh-nghe" class="navlink flex items-center whitespace-nowrap" data-i18n="nav_industry">Ngành nghề</a>
+    <a href="#mat-bang" class="navlink flex items-center whitespace-nowrap">Tổng mặt bằng</a>
+    <a href="#phan-khu" class="navlink flex items-center whitespace-nowrap" data-i18n="nav_lots">Phân khu & Quỹ lô</a>
+    <a href="#chi-phi" class="navlink flex items-center whitespace-nowrap" data-i18n="nav_cost">Dự toán chi phí</a>
+    <a href="#tien-ich" class="navlink flex items-center whitespace-nowrap">Tiện ích</a>
+    <a href="#tien-do" class="navlink flex items-center whitespace-nowrap">Tiến độ</a>
+    <a href="#media" class="navlink flex items-center whitespace-nowrap">Media</a>
+    <a href="#tin-tuc" class="navlink flex items-center whitespace-nowrap">Tin tức</a>
+  </div>
+</div>
+
+<main class="max-w-[1280px] mx-auto px-4 py-8 space-y-12">
+
+<!-- ============ KHỐI 2 CỘT: TỔNG QUAN + HẠ TẦNG + NGÀNH NGHỀ (TRÁI) | FORM + CHÍNH SÁCH (PHẢI STICKY) ============ -->
+<section id="tong-quan" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+  <!-- CỘT TRÁI (8 COLS) -->
+  <div class="lg:col-span-8 space-y-4">
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <h2 class="sec-title"><em>PHÁP LÝ</em> & TỔNG QUAN DỰ ÁN</h2>
+      <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-[#fbeeee] text-[#B32B2F] border border-[#efcfcf]">Ưu tiên #1 · Hồ sơ Pháp lý</span>
+    </div>
+
+    <!-- Accordion 0 (ƯU TIÊN #1): Vấn đề pháp lý của dự án -->
+    <details open id="phap-ly" class="card overflow-hidden border-[#efcfcf]">
+      <summary class="acc-head list-none bg-[#fbeeee]/40">
+        <span class="font-bold text-sm flex items-center text-[#B32B2F]"><i class="acc-dot"></i>Vấn đề pháp lý của dự án <span class="ml-2 text-[10px] font-bold px-2 py-0.5 rounded bg-white border border-[#efcfcf] text-[#6e6e73]">Optional theo CĐT · Hạn chế tải về</span></span>
+        <span class="text-xs font-bold text-[#B32B2F]">Thu gọn ⌃</span>
+      </summary>
+      <div class="p-5 space-y-3 text-[13px]">
+        <div class="p-3 rounded-[8px] bg-[#e3f5ea] border border-[#bfe3cd] text-xs text-[#1d1d1f] flex flex-wrap items-center justify-between gap-2">
+          <div><b class="text-[#1f8a4c]">✓ ĐTM (Đánh giá tác động môi trường):</b> Cam kết tiếp nhận đúng ngành nghề — <b>chắc chắn ngành của khách hàng được vào</b>. (MVL chỉ gửi trích lục ĐTM khi khách cần xác nhận ngành, không gửi hồ sơ riêng cho khách của khách).</div>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs bg-[#f5f5f5] px-3 py-2 rounded-[7px] border border-[#e8e2e2]">
+          <span class="text-[#6e6e73]">Chế độ hiển thị Admin (Mô phỏng phân quyền):</span>
+          <div class="inline-flex gap-1 font-bold">
+            <button onclick="setLegalRole('public', this)" class="px-2.5 py-1 rounded bg-[#B32B2F] text-white">Khách hàng (Public)</button>
+            <button onclick="setLegalRole('sales', this)" class="px-2.5 py-1 rounded bg-white border border-[#e8e2e2] text-[#1d1d1f]">Nội bộ Sales</button>
+          </div>
+        </div>
+        <div class="divide-y divide-[#f2eded]" id="legalChecklist"></div>
+      </div>
+    </details>
+
+    <!-- Accordion 1: Thông tin dự án + Liên kết vùng -->
+    <details open class="card overflow-hidden">
+      <summary class="acc-head list-none">
+        <span class="font-bold text-sm flex items-center"><i class="acc-dot"></i>Thông tin dự án & Liên kết vùng</span>
+        <span class="text-xs font-bold text-[#B32B2F]">Thu gọn ⌃</span>
+      </summary>
+      <div class="p-5 space-y-5">
+        <table class="w-full text-[13px] divide-y divide-[#f2eded]">
+          <tr><td class="py-2.5 text-[#6e6e73] w-44">Mã dự án</td><td class="py-2.5 font-semibold">KCN-HY10</td></tr>
+          <tr><td class="py-2.5 text-[#6e6e73]">Tên thương mại</td><td class="py-2.5 font-semibold">Khu công nghiệp Số 10 – Hưng Yên</td></tr>
+          <tr><td class="py-2.5 text-[#6e6e73]">Chủ đầu tư</td><td class="py-2.5 font-semibold">Công ty TNHH Đầu tư Phát triển Công nghiệp Quang Vinh</td></tr>
+          <tr><td class="py-2.5 text-[#6e6e73]">Đơn vị phân phối</td><td class="py-2.5 font-semibold">Công ty CP Đầu tư Mai Việt Industrial (MaiVietLand)</td></tr>
+          <tr><td class="py-2.5 text-[#6e6e73]">Địa chỉ / Vị trí</td><td class="py-2.5 font-semibold">Tỉnh Hưng Yên · Đường tránh Quang Vinh & Đại lộ Tân Phúc – Võng Phan</td></tr>
+          <tr><td class="py-2.5 text-[#6e6e73]">Hình thức / Pháp lý</td><td class="py-2.5 font-semibold">Đất công nghiệp thuê lại có hạ tầng (Thời hạn dự án KCN theo GCNĐKĐT)</td></tr>
+          <tr><td class="py-2.5 text-[#6e6e73]">Tiến độ triển khai</td><td class="py-2.5 font-semibold">Khởi công tháng 09/2026 · Bàn giao mặt bằng sớm nhất Quý I/2027</td></tr>
+        </table>
+
+        <!-- Khối Liên kết vùng trực quan (giống sơ đồ 10p - 15p - 20p của Legacy 89) -->
+        <div class="rounded-[10px] bg-[#fbeeee]/50 border border-[#efcfcf] p-4">
+          <div class="text-xs font-bold text-[#B32B2F] uppercase mb-3">Kết nối giao thông & Logistics chiến lược</div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+            <div class="bg-white rounded-[8px] p-3 border border-[#e8e2e2]">
+              <div class="text-xl font-extrabold text-[#B32B2F]">05 <span class="text-xs font-semibold">phút</span></div>
+              <div class="text-[11px] font-bold mt-1">Cao tốc HN – HP (5B)</div>
+              <div class="text-[10px] text-[#6e6e73]">Trục Tân Phúc – Võng Phan</div>
+            </div>
+            <div class="bg-white rounded-[8px] p-3 border border-[#e8e2e2]">
+              <div class="text-xl font-extrabold text-[#B32B2F]">30 <span class="text-xs font-semibold">phút</span></div>
+              <div class="text-[11px] font-bold mt-1">Trung tâm Hà Nội</div>
+              <div class="text-[10px] text-[#6e6e73]">Kết nối Vành đai 4</div>
+            </div>
+            <div class="bg-white rounded-[8px] p-3 border border-[#e8e2e2]">
+              <div class="text-xl font-extrabold text-[#B32B2F]">45 <span class="text-xs font-semibold">phút</span></div>
+              <div class="text-[11px] font-bold mt-1">Sân bay Quốc tế Nội Bài</div>
+              <div class="text-[10px] text-[#6e6e73]">Thuận tiện chuyên gia FDI</div>
+            </div>
+            <div class="bg-white rounded-[8px] p-3 border border-[#e8e2e2]">
+              <div class="text-xl font-extrabold text-[#B32B2F]">60 <span class="text-xs font-semibold">phút</span></div>
+              <div class="text-[11px] font-bold mt-1">Cảng Quốc tế Hải Phòng</div>
+              <div class="text-[10px] text-[#6e6e73]">Cont 20ft: 4,125tr · 40ft: 4,51tr</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </details>
+
+    <!-- Accordion 2: Quy mô & Thông số xây dựng + Chi phí hạ tầng -->
+    <details open class="card overflow-hidden">
+      <summary class="acc-head list-none">
+        <span class="font-bold text-sm flex items-center"><i class="acc-dot"></i>Quy mô, Thông số xây dựng & Chi phí cơ bản</span>
+        <span class="text-xs font-bold text-[#B32B2F]">Thu gọn ⌃</span>
+      </summary>
+      <div class="p-5 space-y-4">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="rounded-[8px] bg-[#fbeeee]/60 border border-[#efcfcf] p-3 text-center">
+            <div class="text-2xl font-extrabold brand">199,62 ha</div>
+            <div class="text-[11px] text-[#6e6e73] mt-0.5">Tổng diện tích KCN</div>
+          </div>
+          <div class="rounded-[8px] bg-[#fbeeee]/60 border border-[#efcfcf] p-3 text-center">
+            <div class="text-2xl font-extrabold brand">70%</div>
+            <div class="text-[11px] text-[#6e6e73] mt-0.5">Tỷ lệ xây dựng tối đa</div>
+          </div>
+          <div class="rounded-[8px] bg-[#fbeeee]/60 border border-[#efcfcf] p-3 text-center">
+            <div class="text-2xl font-extrabold brand">5 tầng</div>
+            <div class="text-[11px] text-[#6e6e73] mt-0.5">Tầng cao tối đa</div>
+          </div>
+          <div class="rounded-[8px] bg-[#fbeeee]/60 border border-[#efcfcf] p-3 text-center">
+            <div class="text-2xl font-extrabold brand">125 USD</div>
+            <div class="text-[11px] text-[#6e6e73] mt-0.5">Giá thuê đất từ (/m²)</div>
+          </div>
+        </div>
+
+        <table class="w-full text-[13px] divide-y divide-[#f2eded]">
+          <tr><td class="py-2 text-[#6e6e73] w-52">Tổng mức đầu tư</td><td class="py-2 font-semibold">2.992 tỷ đồng</td></tr>
+          <tr><td class="py-2 text-[#6e6e73]">Diện tích dịch vụ – lưu trú</td><td class="py-2 font-semibold">18,76 ha (Lưu trú công nhân, chuyên gia, bệnh viện, mầm non, sân golf, bể bơi)</td></tr>
+          <tr><td class="py-2 text-[#6e6e73]">Phí quản lý cơ sở hạ tầng</td><td class="py-2 font-semibold text-[#B32B2F]">0,7 USD/m²/năm (chưa VAT) · Miễn 1 năm (hoặc 3 năm nếu đạt công trình xanh)</td></tr>
+          <tr><td class="py-2 text-[#6e6e73]">Phí nước sạch / Nước thải</td><td class="py-2 font-semibold">Nước sạch: 14.600 đ/m³ · Xử lý nước thải: 13.500 đ/m³</td></tr>
+          <tr><td class="py-2 text-[#6e6e73]">Tiền thuê đất thô</td><td class="py-2 font-semibold">Miễn 14 năm đầu (sau đó nộp hằng năm theo biểu phí CQNN)</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <!-- Accordion 3: Hạ tầng kỹ thuật (Khối bổ sung BĐS Công nghiệp — Click mở Pop-up chi tiết) -->
+    <details open id="ha-tang" class="card overflow-hidden">
+      <summary class="acc-head list-none">
+        <span class="font-bold text-sm flex items-center"><i class="acc-dot"></i>Hạ tầng kỹ thuật đồng bộ (Click từng hạng mục để xem chi tiết)</span>
+        <span class="text-xs font-bold text-[#B32B2F]">Thu gọn ⌃</span>
+      </summary>
+      <div class="p-5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+          <div onclick="openInfraModal('power')" class="cursor-pointer group border border-[#e8e2e2] hover:border-[#B32B2F] rounded-[8px] p-4 transition">
+            <div class="flex justify-between text-xs"><span class="font-bold text-[#B32B2F]">01 · Cấp điện</span><span class="text-[#6e6e73] group-hover:text-[#B32B2F]">↗</span></div>
+            <div class="text-lg font-extrabold mt-1">252 MVA (110 kV)</div>
+            <div class="text-xs text-[#6e6e73] mt-0.5">2 nguồn độc lập Bãi Sậy & Ân Thi 2</div>
+          </div>
+          <div onclick="openInfraModal('water')" class="cursor-pointer group border border-[#e8e2e2] hover:border-[#B32B2F] rounded-[8px] p-4 transition">
+            <div class="flex justify-between text-xs"><span class="font-bold text-[#B32B2F]">02 · Cấp nước sạch</span><span class="text-[#6e6e73] group-hover:text-[#B32B2F]">↗</span></div>
+            <div class="text-lg font-extrabold mt-1">11.000 m³/ngày</div>
+            <div class="text-xs text-[#6e6e73] mt-0.5">Đơn giá 14.600 đ/m³</div>
+          </div>
+          <div onclick="openInfraModal('wastewater')" class="cursor-pointer group border border-[#e8e2e2] hover:border-[#B32B2F] rounded-[8px] p-4 transition bg-[#fbeeee]/30">
+            <div class="flex justify-between text-xs"><span class="font-bold text-[#B32B2F]">03 · Nước thải</span><span class="text-[#B32B2F] font-bold">64 chỉ tiêu ↗</span></div>
+            <div class="text-lg font-extrabold mt-1">8.000 m³/ngày</div>
+            <div class="text-xs text-[#6e6e73] mt-0.5">Phí 13.500 đ/m³ · Click xem 64 chỉ tiêu</div>
+          </div>
+          <div onclick="openInfraModal('traffic')" class="cursor-pointer group border border-[#e8e2e2] hover:border-[#B32B2F] rounded-[8px] p-4 transition">
+            <div class="flex justify-between text-xs"><span class="font-bold text-[#B32B2F]">04 · Giao thông</span><span class="text-[#6e6e73] group-hover:text-[#B32B2F]">↗</span></div>
+            <div class="text-lg font-extrabold mt-1">10,5 – 15 m</div>
+            <div class="text-xs text-[#6e6e73] mt-0.5">Bố trí dạng bàn cờ thông thoáng</div>
+          </div>
+          <div onclick="openInfraModal('flood')" class="cursor-pointer group border border-[#e8e2e2] hover:border-[#B32B2F] rounded-[8px] p-4 transition">
+            <div class="flex justify-between text-xs"><span class="font-bold text-[#B32B2F]">05 · Phòng lụt</span><span class="text-[#6e6e73] group-hover:text-[#B32B2F]">↗</span></div>
+            <div class="text-lg font-extrabold mt-1">3 lớp bảo vệ</div>
+            <div class="text-xs text-[#6e6e73] mt-0.5">Đê bao, kênh tiêu & trạm bơm</div>
+          </div>
+          <div onclick="openInfraModal('service')" class="cursor-pointer group border border-[#e8e2e2] hover:border-[#B32B2F] rounded-[8px] p-4 transition">
+            <div class="flex justify-between text-xs"><span class="font-bold text-[#B32B2F]">06 · Dịch vụ – Lưu trú</span><span class="text-[#6e6e73] group-hover:text-[#B32B2F]">↗</span></div>
+            <div class="text-lg font-extrabold mt-1">18,76 ha</div>
+            <div class="text-xs text-[#6e6e73] mt-0.5">Nhà công nhân, chuyên gia, y tế</div>
+          </div>
+        </div>
+      </div>
+    </details>
+
+    <!-- Accordion 4: Ngành nghề thu hút đầu tư (Khối bổ sung BĐS Công nghiệp) -->
+    <details open id="nganh-nghe" class="card overflow-hidden">
+      <summary class="acc-head list-none">
+        <span class="font-bold text-sm flex items-center"><i class="acc-dot"></i>Ngành nghề thu hút đầu tư (34 nhóm ngành · ≥ 30% Công nghệ cao)</span>
+        <span class="text-xs font-bold text-[#B32B2F]">Thu gọn ⌃</span>
+      </summary>
+      <div class="p-5 space-y-3">
+        <div class="p-3.5 rounded-[8px] bg-[#fbeeee] border border-[#efcfcf] text-xs text-[#1d1d1f]">
+          <b class="text-[#B32B2F]">Tính chất KCN Công nghệ cao:</b> Tối thiểu <b>30%</b> diện tích đất công nghiệp dành cho dự án công nghệ cao, CNTT, chuyển giao công nghệ, R&D, khởi nghiệp sáng tạo, giáo dục – đào tạo.
+        </div>
+        <div class="flex flex-wrap gap-2 items-center justify-between pt-1">
+          <div class="flex flex-wrap gap-1.5" id="indChips"></div>
+          <div class="flex items-center gap-2">
+            <label class="text-xs font-semibold flex items-center gap-1"><input type="checkbox" id="indCond" onchange="renderInd()" /> Có điều kiện</label>
+            <input id="indSearch" oninput="renderInd()" placeholder="Tìm ngành / mã C26…" class="text-xs border border-[#e8e2e2] rounded-[6px] px-2.5 py-1.5 w-44" />
+          </div>
+        </div>
+        <div class="text-xs text-[#6e6e73] flex justify-between">
+          <span id="indCount"></span>
+          <button id="indToggleBtn" onclick="toggleIndExpand()" class="font-bold brand hover:underline">Xem tất cả 34 nhóm ngành ↓</button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 divide-y divide-[#f0ecec]" id="indList"></div>
+        <div id="indMoreWrap" class="pt-2 text-center">
+          <button onclick="toggleIndExpand()" id="indMoreBtn" class="px-4 py-1.5 rounded-[7px] border border-[#e8e2e2] text-xs font-bold hover:bg-[#f5f5f5]">Xem thêm 28 ngành còn lại ↓</button>
+        </div>
+      </div>
+    </details>
+
+    <!-- Accordion 5: Mô tả & Ưu đãi CĐT -->
+    <details class="card overflow-hidden">
+      <summary class="acc-head list-none">
+        <span class="font-bold text-sm flex items-center"><i class="acc-dot"></i>Mô tả dự án & Ưu đãi đầu tư</span>
+        <span class="text-xs font-bold text-[#B32B2F]">Mở rộng ⌄</span>
+      </summary>
+      <div class="p-5 text-[13.5px] text-[#444444] space-y-2">
+        <p><b>Ưu đãi tiền thuê đất thô:</b> Miễn 14 năm đầu tiên.</p>
+        <p><b>Ưu đãi phí quản lý hạ tầng:</b> Miễn 01 năm đầu; miễn thêm 02 năm nếu nhà đầu tư đăng ký tham gia chứng nhận công trình xanh nhà xưởng.</p>
+        <p><b>Ưu đãi theo diện tích (≥ 1,5 ha):</b> Hướng dẫn và hỗ trợ miễn phí các thủ tục xin cấp Giấy chứng nhận Đăng ký doanh nghiệp (ERC) và Giấy chứng nhận Đăng ký đầu tư (IRC).</p>
+        <p><b>Tiến độ thanh toán 4 đợt:</b> 30% Đặt cọc, ký HĐ nguyên tắc → 50% Xin IRC/ERC, ký HĐ thuê → 15% Bàn giao mặt bằng → 5% Bàn giao GCN.</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- CỘT PHẢI STICKY (4 COLS — GIỐNG LEGACY 89) -->
+  <aside class="lg:col-span-4 space-y-4 lg:sticky lg:top-[128px]">
+    <!-- Box 1: Đăng ký nhận thông tin dự án & ưu đãi -->
+    <div id="tu-van" class="card overflow-hidden shadow-sm">
+      <div class="bg-[#B32B2F] text-white px-5 py-3.5 text-center font-extrabold text-xs uppercase tracking-wide">
+        Đăng ký nhận thông tin dự án & ưu đãi
+      </div>
+      <div class="p-5 space-y-3">
+        <ul class="text-xs text-[#444444] space-y-1.5">
+          <li class="flex gap-2"><span class="text-[#B32B2F] font-bold">✓</span>Cập nhật bảng giá từng lô & chính sách ưu đãi mới nhất từ Chủ đầu tư Quang Vinh.</li>
+          <li class="flex gap-2"><span class="text-[#B32B2F] font-bold">✓</span>Kiểm tra ngành nghề phù hợp quy hoạch & tư vấn thủ tục IRC/ERC miễn phí (từ 1,5 ha).</li>
+          <li class="flex gap-2"><span class="text-[#B32B2F] font-bold">✓</span>Cam kết bảo mật thông tin theo Nghị định 13/2023/NĐ-CP.</li>
+        </ul>
+        <div class="text-[11px] bg-[#fbeeee] text-[#B32B2F] font-bold px-3 py-1.5 rounded-[6px]" id="formContext">
+          Đang chọn: KCN Số 10 – Hưng Yên · Lô CN9.2 (1,2 ha)
+        </div>
+        <form onsubmit="event.preventDefault(); this.innerHTML='<div class=\'text-center py-6\'><div class=\'text-3xl\'>✅</div><div class=\'mt-2 font-bold text-[#1f8a4c]\'>Đã gửi yêu cầu tư vấn!</div><div class=\'text-xs text-[#6e6e73] mt-1\'>Chuyên viên MaiViet Industrial sẽ liên hệ sớm.</div></div>'" class="space-y-2.5 text-xs">
+          <input required placeholder="Nhập họ và tên *" class="w-full border border-[#e8e2e2] rounded-[6px] px-3 py-2" />
+          <input required placeholder="Nhập số điện thoại *" class="w-full border border-[#e8e2e2] rounded-[6px] px-3 py-2" />
+          <input placeholder="Tên doanh nghiệp / Ngành nghề" class="w-full border border-[#e8e2e2] rounded-[6px] px-3 py-2" />
+          <label class="flex items-start gap-2 text-[11px] text-[#6e6e73]">
+            <input type="checkbox" required class="mt-0.5" />
+            <span>Tôi đồng ý với Điều khoản dịch vụ và Chính sách bảo vệ dữ liệu cá nhân.</span>
+          </label>
+          <button class="w-full py-2.5 rounded-[7px] bg-[#B32B2F] hover:bg-[#8E1F23] text-white font-bold text-xs uppercase transition">Nhận bảng giá & ưu đãi</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Box 2: Chính sách đầu tư & Công cụ dự toán -->
+    <div class="card overflow-hidden">
+      <div class="bg-[#B32B2F] text-white px-5 py-3 text-center font-extrabold text-xs uppercase tracking-wide">
+        Chính sách ưu đãi đầu tư
+      </div>
+      <div class="p-4 bg-[#f5f5f5] space-y-2.5">
+        <div class="bg-white rounded-[8px] border border-[#e8e2e2] p-4 space-y-2 text-xs">
+          <div class="font-extrabold text-[#B32B2F] text-sm">CHÍNH SÁCH KCN SỐ 10 HƯNG YÊN</div>
+          <div class="p-2 bg-[#fbeeee] rounded font-bold text-[#1d1d1f]">• Miễn 14 năm tiền thuê đất thô</div>
+          <div class="p-2 bg-[#f5f5f5] rounded font-semibold">• Miễn 1–3 năm phí QLHT</div>
+          <div class="p-2 bg-[#f5f5f5] rounded font-semibold">• Miễn phí thủ tục ERC/IRC (từ 1,5 ha)</div>
+          <div class="p-2 bg-[#f5f5f5] rounded font-semibold">• Thanh toán 4 đợt: 30% - 50% - 15% - 5%</div>
+        </div>
+        <a href="#chi-phi" class="block w-full text-center py-2 rounded-[7px] bg-[#B32B2F] text-white text-xs font-bold">Mở bộ dự toán chi phí →</a>
+      </div>
+    </div>
+  </aside>
+</section>
+
+<!-- ============ TỔNG MẶT BẰNG DỰ ÁN (3 TABS GIỐNG LEGACY 89) ============ -->
+<section id="mat-bang" class="space-y-4">
+  <h2 class="sec-title"><em>TỔNG MẶT BẰNG</em> DỰ ÁN</h2>
+  <div class="card overflow-hidden">
+    <div class="grid grid-cols-3 border-b border-[#e8e2e2] text-xs font-bold text-center">
+      <button onclick="switchMbTab('vr3d', this)" class="mb-tab py-3 bg-[#fbeeee] text-[#B32B2F] border-b-2 border-[#B32B2F]">🎥 VR 360 / 3D (Theo CĐT)</button>
+      <button onclick="switchMbTab('mb', this)" class="mb-tab py-3 text-[#6e6e73] hover:bg-[#f5f5f5]">🗺️ Mặt bằng phân lô</button>
+      <button onclick="switchMbTab('map', this)" class="mb-tab py-3 text-[#6e6e73] hover:bg-[#f5f5f5]">📍 Bản đồ (Tham khảo IIPMap)</button>
+    </div>
+    <div id="mb-content" class="p-4 bg-[#f5f5f5]">
+      <div class="relative rounded-[8px] overflow-hidden border border-[#e8e2e2]">
+        <img src="assets/kcn10/lot_cn92.jpg" class="w-full h-[360px] object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent flex flex-col justify-end p-5 text-white">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <span class="px-2 py-0.5 rounded bg-[#B32B2F] text-[10px] font-bold uppercase">VR 360 / 3D · Optional theo CĐT</span>
+              <div class="text-base font-extrabold mt-1">Tham quan thực tế ảo KCN Số 10 – Hưng Yên</div>
+              <div class="text-xs text-white/80">Hiển thị khi Chủ đầu tư cung cấp dữ liệu VR 360 hoặc mô hình 3D.</div>
+            </div>
+            <button onclick="switchMbTab('mb', document.querySelectorAll('.mb-tab')[1])" class="px-4 py-2 rounded-[7px] bg-white text-[#1d1d1f] text-xs font-bold">Xem mặt bằng 2D ›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PHÂN KHU DỰ ÁN (CAROUSEL THẺ FOOTER ĐỎ — GIỐNG LEGACY 89) ============ -->
+<section class="space-y-4">
+  <h2 class="sec-title"><em>PHÂN KHU</em> DỰ ÁN</h2>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-3.5">
+    <div onclick="document.getElementById('zoneFilter').value='CN1';applyLotFilter();document.getElementById('phan-khu').scrollIntoView({behavior:'smooth'})" class="cursor-pointer card overflow-hidden group">
+      <img src="assets/kcn10/lot_cn21.jpg" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300" />
+      <div class="bg-[#B32B2F] text-white px-3.5 py-2.5 flex items-center justify-between text-xs font-bold">
+        <span>Phân khu CN1 – CN4</span><span>›</span>
+      </div>
+    </div>
+    <div onclick="document.getElementById('zoneFilter').value='CN5';applyLotFilter();document.getElementById('phan-khu').scrollIntoView({behavior:'smooth'})" class="cursor-pointer card overflow-hidden group">
+      <img src="assets/kcn10/lot_cn92.jpg" class="w-full h-36 object-cover group-hover:scale-105 transition duration-300" />
+      <div class="bg-[#B32B2F] text-white px-3.5 py-2.5 flex items-center justify-between text-xs font-bold">
+        <span>Phân khu CN5 – CN8</span><span>›</span>
+      </div>
+    </div>
+    <div onclick="document.getElementById('zoneFilter').value='CN9';applyLotFilter();document.getElementById('phan-khu').scrollIntoView({behavior:'smooth'})" class="cursor-pointer card overflow-hidden group">
+      <img src="assets/kcn10/lot_cn92.jpg" class="w-full h-36 object-cover object-bottom group-hover:scale-105 transition duration-300" />
+      <div class="bg-[#B32B2F] text-white px-3.5 py-2.5 flex items-center justify-between text-xs font-bold">
+        <span>Phân khu CN9 – CN12</span><span>›</span>
+      </div>
+    </div>
+    <div onclick="openInfraModal('service')" class="cursor-pointer card overflow-hidden group">
+      <img src="assets/kcn10/lot_cn21.jpg" class="w-full h-36 object-cover object-bottom group-hover:scale-105 transition duration-300" />
+      <div class="bg-[#B32B2F] text-white px-3.5 py-2.5 flex items-center justify-between text-xs font-bold">
+        <span>Khu Dịch vụ 18,76 ha</span><span>›</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SẢN PHẨM ĐIỂN HÌNH (GIỐNG LEGACY 89) ============ -->
+<section class="space-y-4">
+  <h2 class="sec-title"><em>SẢN PHẨM</em> DỰ ÁN</h2>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-3.5">
+    <div onclick="selectLot('CN9.2', true)" class="cursor-pointer card overflow-hidden group">
+      <img src="assets/kcn10/lot_cn92.jpg" class="w-full h-36 object-cover object-top" />
+      <div class="bg-[#B32B2F] text-white px-3.5 py-2.5 flex items-center justify-between text-xs font-bold">
+        <span>★ Lô góc CN9.2 (1,2 ha)</span><span>›</span>
+      </div>
+    </div>
+    <div onclick="selectLot('CN2.1', true)" class="cursor-pointer card overflow-hidden group">
+      <img src="assets/kcn10/lot_cn21.jpg" class="w-full h-36 object-cover object-top" />
+      <div class="bg-[#B32B2F] text-white px-3.5 py-2.5 flex items-center justify-between text-xs font-bold">
+        <span>★ Lô DDI CN2.1 (6.000 m²)</span><span>›</span>
+      </div>
+    </div>
+    <div onclick="document.getElementById('areaFilter').value='1to2';applyLotFilter();document.getElementById('phan-khu').scrollIntoView({behavior:'smooth'})" class="cursor-pointer card overflow-hidden group">
+      <img src="assets/kcn10/lot_cn92.jpg" class="w-full h-36 object-cover object-center" />
+      <div class="bg-[#B32B2F] text-white px-3.5 py-2.5 flex items-center justify-between text-xs font-bold">
+        <span>Quỹ lô 1 – 2 ha</span><span>›</span>
+      </div>
+    </div>
+    <div onclick="document.getElementById('areaFilter').value='2to5';applyLotFilter();document.getElementById('phan-khu').scrollIntoView({behavior:'smooth'})" class="cursor-pointer card overflow-hidden group">
+      <img src="assets/kcn10/lot_cn21.jpg" class="w-full h-36 object-cover object-center" />
+      <div class="bg-[#B32B2F] text-white px-3.5 py-2.5 flex items-center justify-between text-xs font-bold">
+        <span>Quỹ lô lớn 2 – 5 ha</span><span>›</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CHỈ LÔ DỰ ÁN & QUỸ LÔ DỰ ÁN (GIỐNG CHỈ CĂN & QUỸ CĂN LEGACY 89) ============ -->
+<section id="phan-khu" class="space-y-6">
+  <div>
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+      <h2 class="sec-title"><em>CHỈ LÔ</em> DỰ ÁN</h2>
+      <div class="text-xs text-[#6e6e73]">Đồng bộ trạng thái từ ERP/Thư ký dự án (<b id="syncTime" class="text-[#1d1d1f]">vừa xong</b>)</div>
+    </div>
+
+    <div class="card p-3 flex flex-wrap gap-3 items-center mb-3">
+      <div class="flex flex-wrap gap-2 text-xs font-bold" id="statusChips"></div>
+      <select id="areaFilter" onchange="applyLotFilter()" class="text-xs border border-[#e8e2e2] rounded-[6px] px-2.5 py-1.5 font-semibold">
+        <option value="all">Mọi diện tích</option>
+        <option value="lt1">Dưới 1 ha</option>
+        <option value="1to2">1 – 2 ha</option>
+        <option value="2to5">2 – 5 ha</option>
+        <option value="gt5">Trên 5 ha</option>
+      </select>
+      <select id="zoneFilter" onchange="applyLotFilter()" class="text-xs border border-[#e8e2e2] rounded-[6px] px-2.5 py-1.5 font-semibold"></select>
+      <select id="priceFilter" onchange="applyLotFilter()" class="text-xs border border-[#e8e2e2] rounded-[6px] px-2.5 py-1.5 font-semibold">
+        <option value="all">Mọi mức giá</option>
+        <option value="125">Từ 125 USD/m² (~3,18 Tr đ)</option>
+        <option value="130to135">130 – 135 USD/m²</option>
+        <option value="gt135">Trên 135 USD/m²</option>
+      </select>
+      <div class="ml-auto text-xs text-[#6e6e73]"><b id="lotCount" class="text-[#1d1d1f]">0</b> lô phù hợp · <b id="lotAvail" class="text-[#1f8a4c]">0</b> còn trống</div>
+    </div>
+
+    <div class="grid lg:grid-cols-12 gap-4">
+      <div class="lg:col-span-8 card p-3 relative overflow-hidden">
+        <div class="flex items-center justify-between px-1 pb-2 text-xs">
+          <span class="font-bold">Sơ đồ phân lô 2D</span>
+          <div class="flex gap-1">
+            <button onclick="zoom(1.2)" class="w-7 h-7 rounded border border-[#e8e2e2] font-bold">+</button>
+            <button onclick="zoom(1/1.2)" class="w-7 h-7 rounded border border-[#e8e2e2] font-bold">−</button>
+            <button onclick="resetZoom()" class="px-2 h-7 rounded border border-[#e8e2e2] font-bold">Vừa khung</button>
+          </div>
+        </div>
+        <div class="rounded-[8px] bg-[#f6f3ee] overflow-hidden" style="height:480px">
+          <svg id="lotMap" viewBox="0 0 1000 640" class="w-full h-full"><g id="mapGroup"></g></svg>
+        </div>
+        <div id="tip" class="hidden absolute pointer-events-none bg-[#1f2023] text-white text-xs rounded-[6px] px-3 py-1.5 shadow-lg"></div>
+      </div>
+
+      <div class="lg:col-span-4 card p-5" id="lotPanel">
+        <div class="text-center text-[#6e6e73] py-20 text-xs">Chọn một lô trên sơ đồ để xem thông tin chi tiết</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUỸ LÔ DỰ ÁN (TABLE STYLE LEGACY 89) -->
+  <div>
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+      <h2 class="sec-title"><em>QUỸ LÔ</em> DỰ ÁN <span class="text-xs font-normal text-[#6e6e73] normal-case">(Bảng hàng chỉ xem — Giai đoạn 1)</span></h2>
+      <div id="priceGateNote" class="text-xs text-[#B32B2F] font-bold">🔒 Đăng nhập bằng SĐT để xem giá từng lô</div>
+    </div>
+    <div class="card overflow-hidden">
+      <div class="overflow-x-auto max-h-[380px]">
+        <table class="w-full text-[13px]">
+          <thead class="sticky top-0 bg-[#f7f3f3] text-[11px] font-bold uppercase text-[#444444] border-b border-[#e8e2e2]">
+            <tr class="text-left">
+              <th class="px-4 py-3">Mã lô</th><th>Phân khu</th><th>Diện tích</th><th>Kích thước</th><th>Mặt tiền</th><th>Đơn giá</th><th>Trạng thái</th><th class="pr-4"></th>
+            </tr>
+          </thead>
+          <tbody id="lotTable" class="divide-y divide-[#f0ecec]"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DỰ TOÁN ĐẦU TƯ & CHI PHÍ VẬN HÀNH (CÔNG CỤ TƯƠNG TÁC CHO BĐS CN) ============ -->
+<section id="chi-phi" class="space-y-4">
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <h2 class="sec-title" data-i18n="nav_cost"><em>DỰ TOÁN</em> ĐẦU TƯ & CHI PHÍ VẬN HÀNH</h2>
+    <button onclick="syncLotToCalc()" class="px-3 py-1.5 rounded-[7px] bg-[#fbeeee] text-[#B32B2F] border border-[#efcfcf] text-xs font-bold">↻ Đồng bộ lô đang chọn (<span id="calcLotTag">CN9.2</span>)</button>
+  </div>
+
+  <div class="grid lg:grid-cols-12 gap-5 items-start">
+    <div class="lg:col-span-7 space-y-4">
+      <div class="card p-5 space-y-3">
+        <div class="flex items-center justify-between border-b border-[#f0ecec] pb-2">
+          <span class="font-bold text-sm">A. Đất thuê & Xây dựng nhà xưởng (CAPEX)</span>
+          <span id="ercBadge" class="text-[11px] font-bold px-2 py-0.5 rounded bg-[#fbeeee] text-[#B32B2F]">Thuê ≥ 1,5 ha miễn phí ERC/IRC</span>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3 text-xs">
+          <div><label class="text-[#6e6e73] block mb-1">Diện tích đất thuê (m²)</label><input type="number" id="inArea" value="12000" min="1000" step="500" oninput="calcCost()" class="w-full border border-[#e8e2e2] rounded-[6px] px-3 py-2 font-bold text-sm" /></div>
+          <div><label class="text-[#6e6e73] block mb-1">Đơn giá đất (USD/m² · Từ 125)</label><input type="number" id="inLandPrice" value="125" min="100" step="5" oninput="calcCost()" class="w-full border border-[#e8e2e2] rounded-[6px] px-3 py-2 font-bold text-sm" /></div>
+          <div><label class="text-[#6e6e73] block mb-1">Tỷ lệ xây dựng (% · Tối đa 70%)</label><input type="number" id="inBuildRatio" value="60" min="10" max="70" step="5" oninput="calcCost()" class="w-full border border-[#e8e2e2] rounded-[6px] px-3 py-2 font-bold text-sm" /></div>
+          <div><label class="text-[#6e6e73] block mb-1">Đơn giá xây xưởng (Triệu đ/m² · 2,7–4,5)</label><input type="number" id="inBuildPrice" value="3.5" min="2.7" max="4.5" step="0.1" oninput="calcCost()" class="w-full border border-[#e8e2e2] rounded-[6px] px-3 py-2 font-bold text-sm" /></div>
+        </div>
+        <label class="flex items-center gap-2 text-xs text-[#1d1d1f] bg-[#e3f5ea] border border-[#bfe3cd] rounded-[7px] px-3 py-2 cursor-pointer">
+          <input type="checkbox" id="inGreenCert" onchange="calcCost()" />
+          <span>Đăng ký chứng nhận <b>Công trình xanh nhà xưởng</b> (Miễn thêm 02 năm phí QLHT → Tổng <b>03 năm</b>)</span>
+        </label>
+      </div>
+
+      <div class="card p-5 space-y-3">
+        <div class="font-bold text-sm border-b border-[#f0ecec] pb-2">B. Nhân sự & Mức lương / tháng <span class="text-xs font-normal text-[#6e6e73]">(NĐ 293/2025/NĐ-CP)</span></div>
+        <table class="w-full text-xs">
+          <thead><tr class="text-left text-[#6e6e73] border-b border-[#e8e2e2]"><th class="py-1.5">Nhóm</th><th class="w-24">Số lượng</th><th class="w-28">Lương (Tr đ)</th><th class="text-right">Thành tiền</th></tr></thead>
+          <tbody class="divide-y divide-[#f0ecec]">
+            <tr><td class="py-2 font-semibold">Công nhân <span class="text-[#6e6e73] font-normal">(7,5–9,5 tr)</span></td><td><input type="number" id="cntWorker" value="100" min="0" oninput="calcCost()" class="w-20 border border-[#e8e2e2] rounded px-2 py-1 font-bold" /></td><td><input type="number" id="salWorker" value="8.5" min="4.14" step="0.5" oninput="calcCost()" class="w-24 border border-[#e8e2e2] rounded px-2 py-1 font-bold" /></td><td class="text-right font-bold" id="sumWorker">850,0 Tr</td></tr>
+            <tr><td class="py-2 font-semibold">Kỹ sư, VP <span class="text-[#6e6e73] font-normal">(9,5–14 tr)</span></td><td><input type="number" id="cntEng" value="15" min="0" oninput="calcCost()" class="w-20 border border-[#e8e2e2] rounded px-2 py-1 font-bold" /></td><td><input type="number" id="salEng" value="11.5" min="4.14" step="0.5" oninput="calcCost()" class="w-24 border border-[#e8e2e2] rounded px-2 py-1 font-bold" /></td><td class="text-right font-bold" id="sumEng">172,5 Tr</td></tr>
+            <tr><td class="py-2 font-semibold">Quản lý <span class="text-[#6e6e73] font-normal">(12–20 tr)</span></td><td><input type="number" id="cntMgr" value="5" min="0" oninput="calcCost()" class="w-20 border border-[#e8e2e2] rounded px-2 py-1 font-bold" /></td><td><input type="number" id="salMgr" value="16" min="4.14" step="0.5" oninput="calcCost()" class="w-24 border border-[#e8e2e2] rounded px-2 py-1 font-bold" /></td><td class="text-right font-bold" id="sumMgr">80,0 Tr</td></tr>
+          </tbody>
+        </table>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-2 border-t border-[#f0ecec] text-xs">
+          <div><label class="text-[#6e6e73] block mb-1">Cont 20ft (4,125tr)</label><input type="number" id="cnt20ft" value="10" min="0" oninput="calcCost()" class="w-full border border-[#e8e2e2] rounded px-2 py-1 font-bold" /></div>
+          <div><label class="text-[#6e6e73] block mb-1">Cont 40ft (4,51tr)</label><input type="number" id="cnt40ft" value="10" min="0" oninput="calcCost()" class="w-full border border-[#e8e2e2] rounded px-2 py-1 font-bold" /></div>
+          <div><label class="text-[#6e6e73] block mb-1">Nước sạch (m³)</label><input type="number" id="volWater" value="1500" step="100" oninput="calcCost()" class="w-full border border-[#e8e2e2] rounded px-2 py-1 font-bold" /></div>
+          <div><label class="text-[#6e6e73] block mb-1">Nước thải (m³)</label><input type="number" id="volWaste" value="1200" step="100" oninput="calcCost()" class="w-full border border-[#e8e2e2] rounded px-2 py-1 font-bold" /></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lg:col-span-5 space-y-4">
+      <div class="card overflow-hidden">
+        <div class="bg-[#B32B2F] text-white p-5 flex items-center justify-between">
+          <div>
+            <div class="text-[11px] uppercase text-white/80 font-bold">Tổng mức đầu tư ban đầu (CAPEX)</div>
+            <div class="text-2xl font-extrabold mt-0.5" id="outTotalCapex">63,30 Tỷ đ</div>
+          </div>
+          <span class="px-2.5 py-1 rounded bg-white/15 text-xs font-bold" id="outBuildArea">Xưởng: 7.200 m²</span>
+        </div>
+        <div class="p-5 space-y-3 text-xs">
+          <div class="flex justify-between"><span>• Tiền thuê lại đất (<span id="outLandUSD">$1.500.000</span>):</span><b id="outLandVND">38,10 Tỷ đ</b></div>
+          <div class="flex justify-between"><span>• Chi phí xây dựng xưởng dự kiến:</span><b id="outBuildVND">25,20 Tỷ đ</b></div>
+          <div class="pt-3 border-t border-[#f0ecec]">
+            <div class="font-bold text-[#6e6e73] uppercase mb-2">Tiến độ thanh toán tiền đất 4 đợt:</div>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="p-2 rounded bg-[#f5f5f5]"><b class="brand">30%</b> Cọc & HĐNT: <b class="block" id="pay1">11,43 Tỷ đ</b></div>
+              <div class="p-2 rounded bg-[#f5f5f5]"><b class="brand">50%</b> IRC/ERC & HĐ: <b class="block" id="pay2">19,05 Tỷ đ</b></div>
+              <div class="p-2 rounded bg-[#f5f5f5]"><b class="brand">15%</b> Bàn giao đất: <b class="block" id="pay3">5,72 Tỷ đ</b></div>
+              <div class="p-2 rounded bg-[#f5f5f5]"><b class="brand">5%</b> Bàn giao GCN: <b class="block" id="pay4">1,91 Tỷ đ</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card p-5 space-y-2.5 text-xs">
+        <div class="flex items-center justify-between border-b border-[#f0ecec] pb-2">
+          <div><div class="text-[11px] font-bold brand uppercase">Chi phí vận hành / tháng (OPEX)</div><div class="text-xl font-extrabold" id="outMonthlyOpex">1.226,95 Tr đ/tháng</div></div>
+          <span class="font-bold text-[#6e6e73]" id="outTotalStaff">120 nhân sự</span>
+        </div>
+        <div class="flex justify-between"><span>• Quỹ lương nhân sự / tháng:</span><b id="outSalaryMonth">1.102,5 Tr đ</b></div>
+        <div class="flex justify-between"><span>• Vận chuyển cảng Hải Phòng:</span><b id="outLogMonth">86,4 Tr đ</b></div>
+        <div class="flex justify-between"><span>• Nước sạch & Nước thải:</span><b id="outWaterMonth">38,1 Tr đ</b></div>
+        <div class="flex justify-between pt-2 border-t border-[#f0ecec]"><span>• Phí QLHT (0,7 USD/m²/năm):</span><b class="text-[#1f8a4c]" id="outMgmtYear">Miễn 1 năm đầu</b></div>
+        <div class="flex justify-between"><span>• Tiền thuê đất thô:</span><b class="text-[#1f8a4c]">Miễn 14 năm đầu</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TIỆN ÍCH DỰ ÁN (CAROUSEL NHÃN TRẮNG GIỐNG LEGACY 89) ============ -->
+<section id="tien-ich" class="space-y-4">
+  <h2 class="sec-title"><em>TIỆN ÍCH</em> DỰ ÁN <span class="text-xs font-normal text-[#6e6e73] normal-case">(Khu dịch vụ – lưu trú 18,76 ha)</span></h2>
+  <div class="grid grid-cols-2 md:grid-cols-5 gap-3">
+    <div class="card overflow-hidden"><img src="assets/kcn10/lot_cn92.jpg" class="w-full h-28 object-cover" /><div class="p-2.5 text-center text-xs font-bold">Lưu trú công nhân</div></div>
+    <div class="card overflow-hidden"><img src="assets/kcn10/lot_cn21.jpg" class="w-full h-28 object-cover" /><div class="p-2.5 text-center text-xs font-bold">Nhà chuyên gia</div></div>
+    <div class="card overflow-hidden"><img src="assets/kcn10/lot_cn92.jpg" class="w-full h-28 object-cover object-bottom" /><div class="p-2.5 text-center text-xs font-bold">Bệnh viện & Y tế</div></div>
+    <div class="card overflow-hidden"><img src="assets/kcn10/lot_cn21.jpg" class="w-full h-28 object-cover object-bottom" /><div class="p-2.5 text-center text-xs font-bold">Trường mầm non</div></div>
+    <div class="card overflow-hidden"><img src="assets/kcn10/lot_cn92.jpg" class="w-full h-28 object-cover object-top" /><div class="p-2.5 text-center text-xs font-bold">Thương mại & Sân golf</div></div>
+  </div>
+</section>
+
+<!-- ============ TIẾN ĐỘ DỰ ÁN (TIMELINE TRÁI + LƯỚI 6 ẢNH PHẢI GIỐNG LEGACY 89) ============ -->
+<section id="tien-do" class="space-y-4">
+  <h2 class="sec-title"><em>TIẾN ĐỘ</em> DỰ ÁN</h2>
+  <div class="grid lg:grid-cols-12 gap-6 items-start">
+    <div class="lg:col-span-4 space-y-3 border-l-2 border-[#e8e2e2] pl-4 text-xs">
+      <div><span class="w-2.5 h-2.5 rounded-full bg-[#B32B2F] inline-block -ml-[22px] mr-2"></span><b class="text-[#B32B2F]">Tháng 09/2026</b><div class="text-[#6e6e73] mt-0.5">Chính thức khởi công hạ tầng kỹ thuật KCN Số 10.</div></div>
+      <div><span class="w-2.5 h-2.5 rounded-full bg-[#e8e2e2] inline-block -ml-[22px] mr-2"></span><b>Tháng 11/2026</b><div class="text-[#6e6e73] mt-0.5">Hoàn thiện hồ sơ kỹ thuật, bảng thông số & san nền phân khu.</div></div>
+      <div><span class="w-2.5 h-2.5 rounded-full bg-[#e8e2e2] inline-block -ml-[22px] mr-2"></span><b>Quý I/2027</b><div class="text-[#6e6e73] mt-0.5">Bàn giao mặt bằng sớm nhất cho các nhà đầu tư.</div></div>
+    </div>
+    <div class="lg:col-span-8 grid grid-cols-3 gap-2.5">
+      <img src="assets/kcn10/lot_cn92.jpg" class="h-28 w-full object-cover rounded-[8px] border border-[#e8e2e2]" />
+      <img src="assets/kcn10/lot_cn21.jpg" class="h-28 w-full object-cover rounded-[8px] border border-[#e8e2e2]" />
+      <img src="assets/kcn10/lot_cn92.jpg" class="h-28 w-full object-cover object-bottom rounded-[8px] border border-[#e8e2e2]" />
+      <img src="assets/kcn10/lot_cn21.jpg" class="h-28 w-full object-cover object-bottom rounded-[8px] border border-[#e8e2e2]" />
+      <img src="assets/kcn10/lot_cn92.jpg" class="h-28 w-full object-cover object-top rounded-[8px] border border-[#e8e2e2]" />
+      <div class="relative h-28 rounded-[8px] overflow-hidden border border-[#e8e2e2]">
+        <img src="assets/kcn10/lot_cn21.jpg" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-black/55 flex items-center justify-center text-white text-xl font-extrabold">+5</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HỒ SƠ PHÁP LÝ & THƯ VIỆN MEDIA (TÁCH RIÊNG, KHÔNG DÙNG TỪ "TÀI LIỆU", HẠN CHẾ TẢI VỀ) ============ -->
+<section id="ho-so-phap-ly" class="space-y-4">
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <h2 class="sec-title"><em>HỒ SƠ PHÁP LÝ</em> DỰ ÁN</h2>
+    <span class="text-xs text-[#6e6e73]">Chỉ xem trực tuyến · Hạn chế tải về · Optional theo Chủ đầu tư</span>
+  </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 text-xs font-semibold">
+    <button onclick="openLegalModal('dtm')" class="card p-3.5 flex items-center justify-between hover:border-[#B32B2F] text-left bg-[#e3f5ea]/40 border-[#bfe3cd]">
+      <div><div class="font-bold text-[#1f8a4c]">✅ ĐTM (Ngành nghề được vào)</div><div class="text-[11px] text-[#6e6e73] font-normal mt-0.5">Public · Xem trực tuyến</div></div>
+      <span class="text-[#1f8a4c] font-bold">Xem ›</span>
+    </button>
+    <button onclick="openLegalModal('qh500')" class="card p-3.5 flex items-center justify-between hover:border-[#B32B2F] text-left">
+      <div><div class="font-bold">📐 Quy hoạch chi tiết 1/500</div><div class="text-[11px] text-[#6e6e73] font-normal mt-0.5">Public · Không tải về</div></div>
+      <span class="text-[#B32B2F] font-bold">Xem ›</span>
+    </button>
+    <button onclick="openLegalModal('chutruong')" class="card p-3.5 flex items-center justify-between hover:border-[#B32B2F] text-left">
+      <div><div class="font-bold">📜 Chấp thuận chủ trương ĐT</div><div class="text-[11px] text-[#6e6e73] font-normal mt-0.5">Nội bộ Sales · Admin phân quyền</div></div>
+      <span class="text-[#B32B2F] font-bold">Xem ›</span>
+    </button>
+    <button onclick="openInfraModal('wastewater')" class="card p-3.5 flex items-center justify-between hover:border-[#B32B2F] text-left">
+      <div><div class="font-bold">♻️ 64 chỉ tiêu đấu nối nước thải</div><div class="text-[11px] text-[#6e6e73] font-normal mt-0.5">Public · Xem chi tiết</div></div>
+      <span class="text-[#B32B2F] font-bold">Xem ›</span>
+    </button>
+  </div>
+</section>
+
+<section id="media" class="space-y-4">
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <h2 class="sec-title"><em>THƯ VIỆN</em> MEDIA</h2>
+    <span class="text-xs text-[#6e6e73]">Ảnh phối cảnh · Video dự án · VR 360 / 3D</span>
+  </div>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs font-semibold">
+    <a href="#mat-bang" onclick="switchMbTab('vr3d', document.querySelectorAll('.mb-tab')[0])" class="card p-3 flex items-center justify-between hover:border-[#B32B2F]"><span>🎥 Tour VR 360 / 3D (Theo CĐT)</span><span class="text-[#B32B2F]">Mở ›</span></a>
+    <a href="#mat-bang" onclick="switchMbTab('mb', document.querySelectorAll('.mb-tab')[1])" class="card p-3 flex items-center justify-between hover:border-[#B32B2F]"><span>🗺️ Mặt bằng phân lô 11.11</span><span class="text-[#B32B2F]">Mở ›</span></a>
+    <a href="#mat-bang" onclick="switchMbTab('map', document.querySelectorAll('.mb-tab')[2])" class="card p-3 flex items-center justify-between hover:border-[#B32B2F]"><span>📍 Bản đồ vị trí (IIPMap)</span><span class="text-[#B32B2F]">Mở ›</span></a>
+    <a href="#tien-do" class="card p-3 flex items-center justify-between hover:border-[#B32B2F]"><span>🎬 Ảnh tiến độ thi công</span><span class="text-[#B32B2F]">Mở ›</span></a>
+  </div>
+</section>
+
+<!-- ============ TIN TỨC (3 CARD CÓ BADGE ĐỎ "TIN MỚI NHẤT" GIỐNG LEGACY 89) ============ -->
+<section id="tin-tuc" class="space-y-4">
+  <div class="flex items-center justify-between">
+    <h2 class="sec-title"><em>TIN</em> TỨC</h2>
+    <a href="#tu-van" class="text-xs font-bold text-[#B32B2F]">Xem tất cả ›</a>
+  </div>
+  <div class="grid md:grid-cols-3 gap-4">
+    <div class="card overflow-hidden relative">
+      <span class="absolute top-2.5 right-2.5 bg-[#B32B2F] text-white text-[10px] font-bold px-2 py-0.5 rounded">TIN MỚI NHẤT</span>
+      <img src="assets/kcn10/lot_cn92.jpg" class="w-full h-40 object-cover" />
+      <div class="p-4 text-xs font-bold text-[#1d1d1f]">KCN Số 10 Hưng Yên khởi công hạ tầng 199,62 ha, đón sóng đầu tư công nghệ cao</div>
+    </div>
+    <div class="card overflow-hidden relative">
+      <span class="absolute top-2.5 right-2.5 bg-[#B32B2F] text-white text-[10px] font-bold px-2 py-0.5 rounded">TIN MỚI NHẤT</span>
+      <img src="assets/kcn10/lot_cn21.jpg" class="w-full h-40 object-cover" />
+      <div class="p-4 text-xs font-bold text-[#1d1d1f]">Ra mắt quỹ lô diện tích nhỏ CN2.1 (6.000 m²) & lô góc CN9.2 (1,2 ha) giá từ 125 USD/m²</div>
+    </div>
+    <div class="card overflow-hidden relative">
+      <span class="absolute top-2.5 right-2.5 bg-[#B32B2F] text-white text-[10px] font-bold px-2 py-0.5 rounded">TIN MỚI NHẤT</span>
+      <img src="assets/kcn10/lot_cn92.jpg" class="w-full h-40 object-cover object-bottom" />
+      <div class="p-4 text-xs font-bold text-[#1d1d1f]">Ưu đãi miễn 14 năm tiền thuê đất thô & hỗ trợ miễn phí ERC/IRC cho nhà đầu tư từ 1,5 ha</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ĐỎ ĐẬM GRADIENT (GIỐNG LEGACY 89) ============ -->
+<footer class="text-white py-12 mt-8" style="background:linear-gradient(135deg,#6d1216 0%,#2d080a 60%,#120405 100%)">
+  <div class="max-w-[1280px] mx-auto px-4 grid md:grid-cols-3 gap-8 text-xs">
+    <div>
+      <div class="flex items-center gap-2 mb-3">
+        <span class="w-7 h-7 rounded bg-white text-[#B32B2F] font-extrabold flex items-center justify-center">MV</span>
+        <span class="font-extrabold text-sm tracking-wide">MAIVIETLAND</span>
+      </div>
+      <p class="text-white/75 leading-relaxed">Nền tảng quản lý và phân phối bất động sản hàng đầu Việt Nam.<br/>Kết nối chủ đầu tư, dự án và nhà đầu tư công nghiệp toàn quốc.</p>
+    </div>
+    <div class="space-y-2 text-white/80">
+      <div class="font-bold text-white uppercase mb-2">Điều hướng</div>
+      <div><a href="#tong-quan" class="hover:text-white">Tổng quan dự án</a></div>
+      <div><a href="#ha-tang" class="hover:text-white">Hạ tầng kỹ thuật</a></div>
+      <div><a href="#nganh-nghe" class="hover:text-white">Ngành nghề thu hút</a></div>
+      <div><a href="#phan-khu" class="hover:text-white">Phân khu & Quỹ lô</a></div>
+    </div>
+    <div class="space-y-2 text-white/80">
+      <div class="font-bold text-white uppercase mb-2">Liên hệ</div>
+      <div>📞 Hotline: 1900 1234</div>
+      <div>✉️ info@maivietland.vn</div>
+      <div>📍 Tầng 9 Tháp C, số 219 Trung Kính, Phường Yên Hoà, Thành phố Hà Nội</div>
+    </div>
+  </div>
+  <div class="max-w-[1280px] mx-auto px-4 mt-8 pt-4 border-t border-white/15 text-[11px] text-white/50 flex justify-between">
+    <span>© 2026 MaiVietLand · MaiViet Industrial</span>
+    <span>Bản demo giao diện Web Public GĐ 1 · KCN Số 10 Hưng Yên</span>
+  </div>
+</footer>
+
+<!-- Login modal -->
+<div id="loginModal" class="hidden fixed inset-0 z-[60] bg-black/50 flex items-center justify-center p-4">
+  <div class="bg-white rounded-[12px] p-6 w-full max-w-sm">
+    <div class="font-extrabold text-lg">Đăng nhập để xem giá từng lô</div>
+    <p class="text-sm text-[#6e6e73] mt-1">Nhập số điện thoại, chúng tôi gửi mã OTP.</p>
+    <input placeholder="Số điện thoại" class="mt-4 w-full border border-[#e8e2e2] rounded-[7px] px-3 py-2.5 text-sm" value="0912 345 678" />
+    <input placeholder="Mã OTP" class="mt-2 w-full border border-[#e8e2e2] rounded-[7px] px-3 py-2.5 text-sm" value="123456" />
+    <div class="mt-4 flex gap-2">
+      <button onclick="closeLogin()" class="flex-1 py-2.5 rounded-[7px] border border-[#e8e2e2] text-sm font-bold">Huỷ</button>
+      <button onclick="doLogin()" class="flex-1 py-2.5 rounded-[7px] bg-[#B32B2F] text-white text-sm font-bold">Xác nhận</button>
+    </div>
+  </div>
+</div>
+
+<!-- Infra Detail Pop-up Modal -->
+<div id="infraModal" class="hidden fixed inset-0 z-[65] bg-black/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeInfraModal()">
+  <div class="bg-white rounded-[12px] w-full max-w-3xl max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
+    <div class="px-6 py-4 border-b border-[#e8e2e2] flex items-center justify-between bg-[#f5f5f5]">
+      <div>
+        <div class="text-[11px] font-bold brand uppercase tracking-wider" id="infraModalTag">Hạ tầng kỹ thuật · KCN Số 10</div>
+        <h3 class="text-lg font-extrabold text-[#1d1d1f]" id="infraModalTitle">Chi tiết hạ tầng</h3>
+      </div>
+      <button onclick="closeInfraModal()" class="w-8 h-8 rounded-[7px] border border-[#e8e2e2] bg-white hover:bg-[#fbeeee] font-bold text-[#6e6e73]">✕</button>
+    </div>
+    <div class="p-6 overflow-y-auto flex-1 text-sm" id="infraModalBody"></div>
+    <div class="px-6 py-3 border-t border-[#e8e2e2] bg-[#f5f5f5] flex items-center justify-between text-xs">
+      <span class="text-[#6e6e73]">Nguồn: Hồ sơ kỹ thuật CĐT Quang Vinh · Cập nhật 11/2026</span>
+      <button onclick="closeInfraModal()" class="px-4 py-2 rounded-[7px] bg-[#1d1d1f] text-white font-bold">Đóng</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ================== POP-UP CHI TIẾT HẠ TẦNG & 64 CHỈ TIÊU ================== */
+const INFRA_DETAILS = {
+  power: { tag:'⚡ Cấp điện · 2 nguồn độc lập 110 kV', title:'Hệ thống Cấp điện (Tổng công suất 252 MVA)', html:`<div class="space-y-3"><p class="text-[#444]">Cấp điện từ 2 nguồn 110 kV độc lập:</p><div class="grid sm:grid-cols-2 gap-3"><div class="p-4 rounded-[8px] bg-[#f5f5f5] border border-[#e8e2e2]"><div class="text-xs text-[#6e6e73]">Nguồn 1</div><div class="font-bold mt-0.5">Trạm 110 kV Bãi Sậy</div><div class="text-lg font-extrabold brand mt-1">2 × 63 MVA</div></div><div class="p-4 rounded-[8px] bg-[#f5f5f5] border border-[#e8e2e2]"><div class="text-xs text-[#6e6e73]">Nguồn 2</div><div class="font-bold mt-0.5">Trạm Ân Thi 2</div><div class="text-lg font-extrabold brand mt-1">2 × 63 MVA</div></div></div></div>` },
+  water: { tag:'💧 Cấp nước sạch', title:'Hệ thống Cấp nước sạch (11.000 m³/ngày đêm)', html:`<div class="grid sm:grid-cols-2 gap-3"><div class="p-4 rounded-[8px] bg-[#f5f5f5] border border-[#e8e2e2]"><div class="text-xs text-[#6e6e73]">Công suất</div><div class="text-2xl font-extrabold brand mt-1">11.000 m³/ngày</div></div><div class="p-4 rounded-[8px] bg-[#f5f5f5] border border-[#e8e2e2]"><div class="text-xs text-[#6e6e73]">Đơn giá dự kiến</div><div class="text-2xl font-extrabold mt-1">14.600 đ/m³</div></div></div>` },
+  traffic: { tag:'🛣️ Giao thông nội khu', title:'Mạng lưới Giao thông nội khu', html:`<div class="space-y-2.5"><div class="p-3.5 rounded-[8px] bg-[#f5f5f5] border border-[#e8e2e2] flex justify-between"><span>Quy hoạch</span><b>Dạng bàn cờ thông thoáng</b></div><div class="p-3.5 rounded-[8px] bg-[#f5f5f5] border border-[#e8e2e2] flex justify-between"><span>Mặt cắt lòng đường</span><b class="brand">10,5 – 15 m</b></div></div>` },
+  flood: { tag:'🛡️ Phòng chống ngập lụt', title:'Hệ thống Phòng chống lụt 3 lớp bảo vệ', html:`<div class="space-y-2"><div class="p-3 rounded-[8px] bg-[#f5f5f5] border border-[#e8e2e2]"><b>1. Đê bao quanh dự án</b></div><div class="p-3 rounded-[8px] bg-[#f5f5f5] border border-[#e8e2e2]"><b>2. Hệ thống kênh tiêu thoát nước</b></div><div class="p-3 rounded-[8px] bg-[#f5f5f5] border border-[#e8e2e2]"><b>3. Trạm bơm điều tiết</b></div></div>` },
+  service: { tag:'🏘️ Khu dịch vụ – lưu trú', title:'Hệ sinh thái Dịch vụ & Lưu trú (18,76 ha)', html:`<div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs font-bold"><div class="p-3 rounded-[8px] bg-[#f5f5f5]">🏢 Lưu trú công nhân</div><div class="p-3 rounded-[8px] bg-[#f5f5f5]">🏡 Nhà chuyên gia</div><div class="p-3 rounded-[8px] bg-[#f5f5f5]">🏥 Bệnh viện</div><div class="p-3 rounded-[8px] bg-[#f5f5f5]">🏫 Mầm non</div><div class="p-3 rounded-[8px] bg-[#f5f5f5]">🛍️ Thương mại</div><div class="p-3 rounded-[8px] bg-[#f5f5f5]">⛳ Sân golf, bể bơi</div></div>` }
+};
+function openInfraModal(type){
+  const m=document.getElementById('infraModal'), tag=document.getElementById('infraModalTag'), title=document.getElementById('infraModalTitle'), body=document.getElementById('infraModalBody');
+  if(type==='wastewater'){
+    tag.innerText='♻️ Xử lý nước thải · 8.000 m³/ngày · 13.500 đ/m³'; title.innerText='Tiêu chuẩn nước thải tiếp nhận (64 chỉ tiêu)';
+    body.innerHTML=`<div class="flex flex-wrap justify-between gap-2 mb-3"><span class="text-xs text-[#6e6e73]">Ngưỡng đấu nối trạm xử lý tập trung:</span><input id="wwSearch" oninput="renderWW()" placeholder="Tìm chỉ tiêu: COD, Niken, pH…" class="text-xs border border-[#e8e2e2] rounded-[6px] px-3 py-1.5 w-60" /></div><div class="overflow-x-auto border border-[#e8e2e2] rounded-[8px]"><table class="w-full text-xs"><thead class="bg-[#f5f5f5]"><tr class="text-left text-[#6e6e73] border-b border-[#e8e2e2]"><th class="py-2 px-3 w-10">TT</th><th class="px-3">Chỉ tiêu</th><th class="px-3 w-28">Đơn vị</th><th class="px-3 w-28 text-right">Ngưỡng</th></tr></thead><tbody id="wwBody"></tbody></table></div>`;
+    renderWW();
+  } else { const d=INFRA_DETAILS[type]; tag.innerText=d.tag; title.innerText=d.title; body.innerHTML=d.html; }
+  m.classList.remove('hidden');
+}
+function closeInfraModal(){ document.getElementById('infraModal').classList.add('hidden'); }
+
+const WW=[["Nhu cầu oxy sinh hóa (BOD5 ở 20°C)","mg/l","350"],["Nhu cầu oxy hóa học (COD)","mg/l","450"],["Tổng chất rắn lơ lửng (TSS)","mg/l","300"],["pH","-","6 – 9"],["Nhiệt độ","°C","-"],["Tổng Nitơ (T-N)","mg/l","≤ 50"],["Tổng Phốt pho (T-P)","mg/l","≤ 6"],["Tổng Coliform","MPN hoặc CFU/100 ml","≤ 5.000"],["Độ màu","Pt/Co","≤ 150"],["Asen (As)","mg/l","≤ 0,0405"],["Thủy ngân (Hg)","mg/l","≤ 0,001"],["Chì (Pb)","mg/l","≤ 0,081"],["Cadmi (Cd)","mg/l","≤ 0,02"],["Crom VI (Cr6+)","mg/l","≤ 0,0405"],["Tổng Crom (Cr)","mg/l","≤ 0,5"],["Đồng (Cu)","mg/l","≤ 1,0"],["Kẽm (Zn)","mg/l","≤ 1,0"],["Niken (Ni)","mg/l","≤ 0,1"],["Mangan (Mn)","mg/l","≤ 0,405"],["Sắt (Fe)","mg/l","≤ 0,81"],["Bari (Ba)","mg/l","≤ 1,0"],["Antimon (Sb)","mg/l","≤ 0,02"],["Thiếc (Sn)","mg/l","≤ 0,5"],["Selen (Se)","mg/l","≤ 0,1"],["Xianua (CN-)","mg/l","≤ 0,0567"],["Amoni (N-NH4+), tính theo N","mg/l","≤ 50"],["Phenol (C6H5OH)","mg/l","≤ 0,5"],["Tổng Phenol","mg/l","≤ 0,081"],["Dầu mỡ khoáng","mg/l","≤ 4,0"],["Dầu mỡ động thực vật","mg/l","≤ 30"],["Sunfua (S2-)","mg/l","≤ 0,5"],["Florua (F-)","mg/l","≤ 3,0"],["Clorua (Cl-)","mg/l","≤ 450"],["Clo dư","mg/l","≤ 2,0"],["BVTV Clo hữu cơ","mg/l","≤ 0,0405"],["BVTV Photpho hữu cơ","mg/l","≤ 0,243"],["PCB","mg/l","≤ 0,00243"],["Dioxin/Furan","pgTEQ/l","≤ 10"],["Halogen hữu cơ (AOX)","mg/l","≤ 7,5"],["Chất hoạt động bề mặt anion","mg/l","≤ 3,0"],["Pentachlorophenol","mg/l","≤ 0,001"],["Trichloroethylene","mg/l","≤ 0,06"],["Tetrachloroethylene","mg/l","≤ 0,04"],["Benzene","mg/l","≤ 0,01"],["Methylene chloride","mg/l","≤ 0,02"],["Carbon tetrachloride","mg/l","≤ 0,004"],["1,1-dichloroethylene","mg/l","≤ 0,05"],["1,2-dichloroethane","mg/l","≤ 0,03"],["Chloroform","mg/l","≤ 0,3"],["1,4-Dioxane","mg/l","≤ 0,05"],["DEHP","mg/l","≤ 0,02"],["Vinyl chloride","mg/l","≤ 0,01"],["Acrylonitrile","mg/l","≤ 0,01"],["Bromoform","mg/l","≤ 0,1"],["Naphthalene","mg/l","≤ 0,05"],["Formaldehyde","mg/l","≤ 1,0"],["Epichlorohydrin","mg/l","≤ 0,03"],["Toluene","mg/l","≤ 0,7"],["Xylene","mg/l","≤ 0,5"],["Perchlorate","mg/l","≤ 0,03"],["Acrylamide","mg/l","≤ 0,015"],["Styrene","mg/l","≤ 0,02"],["Bis (2-ethylhexyl) adipate","mg/l","≤ 0,2"],["Sunfit (SO3 2-)","mg/l","≤ 5,0"]];
+function renderWW(){
+  const b=document.getElementById('wwBody'); if(!b)return;
+  const q=(document.getElementById('wwSearch')?.value||'').trim().toLowerCase();
+  const rows=WW.map((r,i)=>[i+1,...r]).filter(r=>!q||r[1].toLowerCase().includes(q));
+  b.innerHTML=rows.map(r=>`<tr class="border-b border-[#f0ecec]"><td class="py-1.5 px-3 text-[#6e6e73]">${r[0]}</td><td class="px-3">${r[1]}</td><td class="px-3 text-[#6e6e73]">${r[2]}</td><td class="px-3 text-right font-bold">${r[3]}</td></tr>`).join('');
+}
+
+/* ================== 34 NGÀNH NGHỀ ================== */
+const IND_GROUPS={food:'Thực phẩm',textile:'Dệt, gỗ, giấy',chem:'Hoá chất, nhựa',metal:'Cơ khí, kim loại',elec:'Điện tử, ô tô',energy:'Năng lượng',service:'Kho vận, dịch vụ',it:'CNTT'};
+const IND=[[1,'Sản xuất, chế biến thực phẩm','C10','food','Trừ giết mổ gia súc, gia cầm'],[2,'Sản xuất đồ uống','C11','food',''],[3,'Sản xuất hàng dệt khác','C139','textile','Không nhuộm, nấu sợi'],[4,'Sản xuất trang phục','C14','textile','Không nhuộm, giặt mài'],[5,'Sản xuất vali, túi xách, yên đệm','15120','textile',''],[6,'Sản xuất sản phẩm khác từ gỗ','C16291','textile',''],[7,'Sản xuất sản phẩm từ giấy và bìa','C1709','textile',''],[8,'Sản xuất bao bì bằng giấy, bìa','C17021','textile',''],[9,'Sản xuất mỹ phẩm, nước hoa','C20231','chem',''],[10,'Sản xuất thuốc, hoá dược','C21','chem','Quy trình thông minh, tự động hoá'],[11,'Sản xuất cao su và plastic','C22','chem','Không hoạt động tái chế'],[12,'Sản xuất khoáng phi kim loại khác','C23','chem',''],[13,'Sản xuất kim loại','C24','metal',''],[14,'Sản xuất kim loại đúc sẵn','C25','metal','Trừ máy móc, thiết bị'],[15,'Xử lý, gia công kim loại (xi mạ nội bộ)','C259','metal','Chỉ nhận dự án có công đoạn xi mạ trong quy trình SX của dự án'],[16,'Sản xuất điện tử, máy vi tính, quang học','C26','elec',''],[17,'Sản xuất thiết bị điện','C27','elec',''],[18,'Sản xuất máy móc, thiết bị khác','C28','metal',''],[19,'Sản xuất ô tô và xe có động cơ','C29','elec',''],[20,'Sản xuất phương tiện vận tải khác','C309','elec',''],[21,'Sản xuất giường, tủ, bàn, ghế','C31','textile',''],[22,'Công nghiệp chế biến, chế tạo khác','C32','metal',''],[23,'Sửa chữa, lắp đặt máy móc, thiết bị','C33','service',''],[24,'Sản xuất điện (điện mặt trời)','D35123','energy',''],[25,'Sản xuất khí đốt, phân phối khí','D3520','energy',''],[26,'Bảo dưỡng, sửa chữa xe & thiết bị','G45200','service',''],[27,'Kho bãi và hỗ trợ vận tải','H52','service',''],[28,'Xuất bản phần mềm','J582','it',''],[29,'Hoạt động viễn thông','K61','it',''],[30,'Lập trình máy tính, tư vấn CNTT','K62','it',''],[31,'Hạ tầng CNTT, dữ liệu, lưu trữ','K63','it',''],[32,'Kinh doanh BĐS, quyền sử dụng đất','M6810','service',''],[33,'Dịch vụ đóng gói','O8292','service',''],[34,'Dịch vụ khác phục vụ sản xuất CN','—','service','']];
+let indGroup='all', indExpanded=false;
+function toggleIndExpand(){ indExpanded=!indExpanded; renderInd(); }
+function renderIndChips(){
+  const c={}; IND.forEach(r=>c[r[3]]=(c[r[3]]||0)+1);
+  const chips=[['all','Tất cả',IND.length],...Object.entries(IND_GROUPS).map(([k,v])=>[k,v,c[k]||0])];
+  document.getElementById('indChips').innerHTML=chips.map(([k,v,n])=>`<button onclick="indGroup='${k}';indExpanded=false;renderIndChips();renderInd()" class="chip ${indGroup===k?'on':''} text-[11px] font-bold px-2.5 py-1 rounded-full border border-[#e8e2e2]">${v} (${n})</button>`).join('');
+}
+function renderInd(){
+  const q=document.getElementById('indSearch').value.trim().toLowerCase(), cond=document.getElementById('indCond').checked;
+  const allRows=IND.filter(r=>(indGroup==='all'||r[3]===indGroup)&&(!cond||r[4])&&(!q||r[1].toLowerCase().includes(q)||r[2].toLowerCase().includes(q)));
+  const isDef=(indGroup==='all'&&!cond&&!q);
+  const showRows=(isDef&&!indExpanded)?allRows.slice(0,6):allRows;
+  document.getElementById('indCount').innerText=`Hiển thị ${showRows.length}/${allRows.length} nhóm ngành`;
+  document.getElementById('indToggleBtn').classList.toggle('hidden',!(isDef&&allRows.length>6));
+  document.getElementById('indMoreWrap').classList.toggle('hidden',!(isDef&&allRows.length>6));
+  document.getElementById('indToggleBtn').innerText=indExpanded?'Thu gọn ↑':'Xem tất cả 34 nhóm ngành ↓';
+  document.getElementById('indMoreBtn').innerText=indExpanded?'Thu gọn về 6 ngành tiêu biểu ↑':`Xem thêm ${allRows.length-6} nhóm ngành còn lại ↓`;
+  document.getElementById('indList').innerHTML=showRows.map(r=>`
+    <div class="py-2.5 flex items-start justify-between gap-2">
+      <div class="flex items-start gap-2.5 min-w-0">
+        <span class="text-xs font-extrabold text-[#B32B2F] w-5 shrink-0">${String(r[0]).padStart(2,'0')}</span>
+        <div><div class="text-xs font-semibold text-[#1d1d1f]">${r[1]}</div>${r[4]?`<div class="text-[11px] text-[#8a5a00]">⚠ ${r[4]}</div>`:`<div class="text-[11px] text-[#6e6e73]">${IND_GROUPS[r[3]]}</div>`}</div>
+      </div>
+      <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-[#f5f5f5] border border-[#e8e2e2] shrink-0">${r[2]}</span>
+    </div>`).join('');
+}
+
+/* ================== TỔNG MẶT BẰNG TABS ================== */
+function switchMbTab(tab, btn){
+  document.querySelectorAll('.mb-tab').forEach(b=>b.className='mb-tab py-3 text-[#6e6e73] hover:bg-[#f5f5f5]');
+  btn.className='mb-tab py-3 bg-[#fbeeee] text-[#B32B2F] border-b-2 border-[#B32B2F]';
+  const c=document.getElementById('mb-content');
+  if(tab==='vr3d') c.innerHTML=`<div class="relative rounded-[8px] overflow-hidden border border-[#e8e2e2]"><img src="assets/kcn10/lot_cn92.jpg" class="w-full h-[360px] object-cover" /><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent flex flex-col justify-end p-5 text-white"><div class="flex flex-wrap items-center justify-between gap-3"><div><span class="px-2 py-0.5 rounded bg-[#B32B2F] text-[10px] font-bold uppercase">VR 360 / 3D · Optional theo CĐT</span><div class="text-base font-extrabold mt-1">Tham quan thực tế ảo KCN Số 10 – Hưng Yên</div><div class="text-xs text-white/80">Hiển thị khi Chủ đầu tư cung cấp dữ liệu VR 360 hoặc mô hình 3D.</div></div><button onclick="switchMbTab('mb', document.querySelectorAll('.mb-tab')[1])" class="px-4 py-2 rounded-[7px] bg-white text-[#1d1d1f] text-xs font-bold">Xem mặt bằng 2D ›</button></div></div></div>`;
+  else if(tab==='mb') c.innerHTML=`<img src="assets/kcn10/lot_cn92.jpg" class="w-full h-[360px] object-cover rounded-[8px] border border-[#e8e2e2]" />`;
+  else c.innerHTML=`<div class="h-[360px] rounded-[8px] bg-white border border-[#e8e2e2] flex flex-col items-center justify-center text-center p-6"><div class="text-4xl">🗺️</div><div class="font-bold mt-2">Bản đồ vị trí KCN Số 10 – Hưng Yên (Tham khảo trải nghiệm IIPMap)</div><div class="text-xs text-[#6e6e73] mt-1">Hiển thị ranh giới KCN, kết nối cảng Hải Phòng – Nội Bài – Cao tốc 5B.</div><div class="mt-3 flex flex-wrap gap-2 justify-center"><a target="_blank" href="https://www.google.com/maps/d/edit?mid=1cywVSlgGD0Y7i2ypnGLcdqxtS3-2WGA" class="px-4 py-2 rounded-[7px] bg-[#B32B2F] text-white text-xs font-bold">Mở trên Google Maps ↗</a><a target="_blank" href="https://iipmap.com/" class="px-4 py-2 rounded-[7px] border border-[#e8e2e2] text-xs font-bold hover:bg-[#f5f5f5]">Tham khảo IIPMap ↗</a></div></div>`;
+}
+
+/* ================== PHÁP LÝ & QUY ĐỔI TỶ GIÁ ================== */
+let fxMode='both', legalRole='public';
+const FX_RATE=25400;
+const LEGAL_ITEMS=[
+  {key:'dtm', name:'Quyết định phê duyệt ĐTM (Đánh giá tác động môi trường)', scope:'public', note:'Chắc chắn ngành của khách hàng được tiếp nhận vào KCN', status:'Đã có · Cho phép xem'},
+  {key:'qh500', name:'Quy hoạch chi tiết tỷ lệ 1/500', scope:'public', note:'Xác định ranh giới phân khu CN1–CN12 & hạ tầng', status:'Đã có · Cho phép xem'},
+  {key:'chutruong', name:'Chấp thuận chủ trương đầu tư & GCNĐKĐT', scope:'sales', note:'Chỉ Admin & Sales nội bộ xem (không public khách)', status:'Nội bộ Sales'},
+  {key:'pccc', name:'Thẩm duyệt PCCC hạ tầng kỹ thuật KCN', scope:'optional', note:'Optional theo CĐT · Cập nhật bổ sung nếu CĐT cung cấp', status:'Đang cập nhật (Optional)'}
+];
+function setLegalRole(role, btn){
+  legalRole=role;
+  btn.parentElement.querySelectorAll('button').forEach(b=>b.className='px-2.5 py-1 rounded '+(b===btn?'bg-[#B32B2F] text-white':'bg-white border border-[#e8e2e2] text-[#1d1d1f]'));
+  renderLegalChecklist();
+}
+function renderLegalChecklist(){
+  const el=document.getElementById('legalChecklist'); if(!el)return;
+  el.innerHTML=LEGAL_ITEMS.map(item=>{
+    const locked=item.scope==='sales' && legalRole==='public';
+    return `<div class="py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div><div class="font-semibold text-[#1d1d1f]">${item.name}</div><div class="text-[11px] text-[#6e6e73]">${item.note}</div></div>
+      <div class="flex items-center gap-2">
+        <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${item.scope==='public'?'bg-[#e3f5ea] text-[#1f8a4c]':(item.scope==='sales'?'bg-[#fff1d6] text-[#8a5a00]':'bg-[#f5f5f5] text-[#6e6e73]')}">${item.status}</span>
+        ${locked?`<span class="text-[11px] text-[#6e6e73] font-semibold">🔒 Nội bộ Sales</span>`:(item.scope==='optional'?`<span class="text-[11px] text-[#6e6e73]">Chưa upload</span>`:`<button onclick="openLegalModal('${item.key}')" class="text-[11px] font-bold text-[#B32B2F] hover:underline">Xem trực tuyến</button>`)}
+      </div>
+    </div>`;
+  }).join('');
+}
+function openLegalModal(key){
+  const item=LEGAL_ITEMS.find(x=>x.key===key)||LEGAL_ITEMS[0];
+  document.getElementById('infraModalTag').innerText='⚖️ Hồ sơ Pháp lý · Chỉ xem trực tuyến (Hạn chế tải về)';
+  document.getElementById('infraModalTitle').innerText=item.name;
+  document.getElementById('infraModalBody').innerHTML=`<div class="p-4 rounded-[8px] bg-[#fbeeee] border border-[#efcfcf] text-xs mb-3"><b>Lưu ý bảo mật:</b> Hệ thống vô hiệu hóa nút tải về. Nội dung hiển thị trực tuyến với watermark định danh người xem.</div><div class="p-6 rounded-[8px] border border-dashed border-[#d5cfc2] bg-[#f5f5f5] text-center space-y-2 select-none" oncontextmenu="return false"><div class="text-xs font-bold uppercase text-[#B32B2F]">Bản xem trực tuyến · Không tải xuống</div><div class="text-sm font-bold">${item.name}</div><div class="text-xs text-[#6e6e73]">${item.note}</div></div>`;
+  document.getElementById('infraModal').classList.remove('hidden');
+}
+function setFxMode(mode, btn){
+  fxMode=mode;
+  document.querySelectorAll('#fxSwitch button').forEach(b=>b.className='px-1.5 py-0.5 rounded '+(b===btn?'bg-white text-[#B32B2F] shadow-sm':'text-[#6e6e73]'));
+  const h=document.getElementById('heroPriceText');
+  if(mode==='usd') h.innerText='Từ 125 USD/m²';
+  else if(mode==='vnd') h.innerText='Từ 3,18 Triệu đ/m²';
+  else h.innerText='Từ 125 USD/m² (~3,18 Tr đ/m²)';
+  renderTable(); if(selected) selectLot(selected);
+}
+function fmtLotPrice(usd){
+  const tr=(usd*FX_RATE/1e6).toLocaleString('vi-VN',{minimumFractionDigits:2,maximumFractionDigits:2});
+  if(fxMode==='usd') return `${usd} USD/m²`;
+  if(fxMode==='vnd') return `${tr} Tr đ/m²`;
+  return `${usd} USD/m² <span class="text-[11px] font-normal text-[#6e6e73]">(~${tr} Tr đ)</span>`;
+}
+
+/* ================== SƠ ĐỒ LÔ 2D & BẢNG HÀNG ================== */
+const STATUS={ avail:{label:'Còn hàng',color:'#1f8a4c',cls:'bg-[#e3f5ea] text-[#1f8a4c]'}, nego:{label:'Đang đàm phán',color:'#E7C873',cls:'bg-[#fff1d6] text-[#8a5a00]'}, leased:{label:'Đã cho thuê',color:'#a6abb3',cls:'bg-[#eeeff1] text-[#5d626b]'} };
+const ZONES=[{z:'CN1',x:300,y:70,w:150,h:110,cols:3,rows:2},{z:'CN2',x:470,y:60,w:150,h:120,cols:3,rows:2},{z:'CN3',x:640,y:80,w:150,h:120,cols:2,rows:2},{z:'CN4',x:250,y:205,w:140,h:120,cols:2,rows:2},{z:'CN5',x:410,y:205,w:150,h:120,cols:3,rows:2},{z:'CN6',x:700,y:225,w:150,h:120,cols:2,rows:2},{z:'CN7',x:200,y:350,w:150,h:120,cols:3,rows:2},{z:'CN8',x:370,y:350,w:150,h:120,cols:2,rows:2},{z:'CN9',x:540,y:350,w:140,h:120,cols:2,rows:2},{z:'CN10',x:700,y:370,w:150,h:110,cols:3,rows:2},{z:'CN11',x:280,y:495,w:170,h:90,cols:3,rows:1},{z:'CN12',x:470,y:495,w:170,h:90,cols:3,rows:1}];
+let seed=7; const rnd=()=>{seed=(seed*9301+49297)%233280;return seed/233280;};
+const LOTS=[];
+ZONES.forEach(Z=>{
+  const gap=6, lw=(Z.w-gap*(Z.cols-1))/Z.cols, lh=(Z.h-gap*(Z.rows-1))/Z.rows; let n=1;
+  for(let r=0;r<Z.rows;r++)for(let c=0;c<Z.cols;c++){
+    const code=`${Z.z}.${n++}`, area=Math.round((8000+rnd()*32000)/100)*100, wdt=Math.round(Math.sqrt(area/1.9)), len=Math.round(area/wdt*10)/10, s=rnd(), status=s<0.55?'avail':(s<0.72?'nego':'leased');
+    LOTS.push({code,zone:Z.z,x:Z.x+c*(lw+gap),y:Z.y+r*(lh+gap),w:lw,h:lh,area,dim:`${wdt} × ${len} m`,front:`Đường ${[15,21,30.5][Math.floor(rnd()*3)]} m`,price:125+Math.floor(rnd()*4)*5,status,real:false,note:'',img:null});
+  }
+});
+function patch(code,o){Object.assign(LOTS.find(x=>x.code===code),o,{real:true});}
+patch('CN9.2',{area:12000,dim:'80 × 147,5 m',front:'Lô góc 2 mặt tiền, trục 30,5 m',price:125,status:'avail',img:'assets/kcn10/lot_cn92.jpg',note:'Khuôn đất vuông vắn 1:2 · Kế khu TM-DV · Phù hợp DDI, FDI & xây xưởng.'});
+patch('CN2.1',{area:6000,dim:'50 × 120 m',front:'Mặt tiền 50 m, đường 21 m',price:125,status:'avail',img:'assets/kcn10/lot_cn21.jpg',note:'Lô diện tích nhỏ hiếm trên tuyến Yên Mỹ – Tân Phúc · Phù hợp DDI.'});
+
+let loggedIn=false, selected=null, statusOn={avail:true,nego:true,leased:true};
+const ha=a=>(a/10000).toLocaleString('vi-VN',{maximumFractionDigits:2})+' ha', m2=a=>a.toLocaleString('vi-VN')+' m²';
+
+function drawMap(){
+  const g=document.getElementById('mapGroup');
+  let s=`<path d="M180,60 L820,40 L900,200 L880,500 L660,610 L240,610 L150,470 L170,250 Z" fill="#fff" stroke="#d5cfc2" stroke-width="2.5" stroke-dasharray="7 5"/>`;
+  s+=`<path d="M120,40 L860,15" stroke="#dcd6c8" stroke-width="14" fill="none"/><text x="420" y="22" font-size="12" fill="#6e6e73" font-weight="700" transform="rotate(-2 420 22)">ĐƯỜNG TRÁNH QUANG VINH</text>`;
+  s+=`<path d="M945,60 L935,620" stroke="#dcd6c8" stroke-width="14" fill="none"/><text x="952" y="330" font-size="12" fill="#6e6e73" font-weight="700" transform="rotate(90 952 330)">TÂN PHÚC – VÕNG PHAN</text>`;
+  [[180,193,900,193],[160,338,890,338],[180,485,880,485],[460,40,460,610],[630,40,640,610]].forEach(([a,b,c,d])=>s+=`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="#e6e1d5" stroke-width="9"/>`);
+  s+=`<rect x="568" y="198" width="120" height="132" rx="8" fill="#bce3c5"/><ellipse cx="628" cy="264" rx="38" ry="24" fill="#9fd3ef"/><text x="628" y="320" font-size="10" text-anchor="middle" fill="#1f6b35" font-weight="700">CÂY XANH</text>`;
+  s+=`<path d="M175,90 L285,80 L285,180 L180,185 Z" fill="#d9e2f3"/><text x="230" y="135" font-size="10" text-anchor="middle" fill="#2c4a7a" font-weight="700">DỊCH VỤ</text>`;
+  ZONES.forEach(Z=>s+=`<text x="${Z.x}" y="${Z.y-5}" font-size="11" fill="#6e6e73" font-weight="800">${Z.z}</text>`);
+  LOTS.forEach(l=>{
+    s+=`<g><rect class="lot" data-code="${l.code}" x="${l.x}" y="${l.y}" width="${l.w}" height="${l.h}" rx="4" fill="${STATUS[l.status].color}"/><text x="${l.x+l.w/2}" y="${l.y+l.h/2+4}" font-size="10" text-anchor="middle" fill="#fff" font-weight="800" pointer-events="none">${l.code}</text>${l.real?`<circle cx="${l.x+l.w-7}" cy="${l.y+7}" r="5" fill="#fff" pointer-events="none"/><text x="${l.x+l.w-7}" y="${l.y+10}" font-size="8" text-anchor="middle" fill="#B32B2F" font-weight="900" pointer-events="none">★</text>`:''}</g>`;
+  });
+  g.innerHTML=s;
+  g.querySelectorAll('.lot').forEach(el=>{
+    el.addEventListener('click',()=>selectLot(el.dataset.code));
+    el.addEventListener('mousemove',e=>{const l=LOTS.find(x=>x.code===el.dataset.code),tip=document.getElementById('tip'),box=tip.parentElement.getBoundingClientRect();tip.innerHTML=`<b>Lô ${l.code}</b> · ${ha(l.area)} · ${STATUS[l.status].label}${loggedIn?` · ${l.price} USD/m²`:''}`;tip.style.left=(e.clientX-box.left+12)+'px';tip.style.top=(e.clientY-box.top+12)+'px';tip.classList.remove('hidden');});
+    el.addEventListener('mouseleave',()=>document.getElementById('tip').classList.add('hidden'));
+  });
+  applyLotFilter();
+}
+function matchLot(l){
+  const a=document.getElementById('areaFilter').value, z=document.getElementById('zoneFilter').value, p=document.getElementById('priceFilter').value;
+  const okA=a==='all'||(a==='lt1'&&l.area<10000)||(a==='1to2'&&l.area>=10000&&l.area<20000)||(a==='2to5'&&l.area>=20000&&l.area<50000)||(a==='gt5'&&l.area>=50000);
+  const okP=p==='all'||(p==='125'&&l.price===125)||(p==='130to135'&&l.price>=130&&l.price<=135)||(p==='gt135'&&l.price>135);
+  return statusOn[l.status]&&okA&&okP&&(z==='all'||l.zone===z);
+}
+function applyLotFilter(){
+  let n=0,av=0;
+  document.querySelectorAll('.lot').forEach(el=>{const l=LOTS.find(x=>x.code===el.dataset.code),ok=matchLot(l);el.classList.toggle('dim',!ok);if(ok){n++;if(l.status==='avail')av++;}});
+  document.getElementById('lotCount').innerText=n; document.getElementById('lotAvail').innerText=av; renderTable();
+}
+function renderStatusChips(){
+  document.getElementById('statusChips').innerHTML=Object.entries(STATUS).map(([k,v])=>`<button onclick="statusOn.${k}=!statusOn.${k};renderStatusChips();applyLotFilter()" class="px-2.5 py-1 rounded-full border flex items-center gap-1.5 ${statusOn[k]?'border-[#1d1d1f] bg-white':'border-[#e8e2e2] opacity-50'}"><i class="w-2.5 h-2.5 rounded-full inline-block" style="background:${v.color}"></i>${v.label}</button>`).join('');
+}
+function renderZoneFilter(){ document.getElementById('zoneFilter').innerHTML=`<option value="all">Mọi phân khu</option>`+ZONES.map(z=>`<option value="${z.z}">Phân khu ${z.z}</option>`).join(''); }
+function renderTable(){
+  const rows=LOTS.filter(matchLot).sort((a,b)=>(b.real-a.real)||a.code.localeCompare(b.code,undefined,{numeric:true}));
+  document.getElementById('lotTable').innerHTML=rows.map(l=>`
+    <tr class="hover:bg-[#fff7f7] cursor-pointer ${selected===l.code?'bg-[#fbeeee]/50':''}" onclick="selectLot('${l.code}',true)">
+      <td class="px-4 py-2.5 font-extrabold text-[#B32B2F]">${l.code} ${l.real?'<span class="text-[10px]">★</span>':''}</td>
+      <td>${l.zone}</td><td>${m2(l.area)}</td><td>${l.dim}</td><td class="text-[#6e6e73] text-xs">${l.front}</td>
+      <td>${loggedIn?`<b>${fmtLotPrice(l.price)}</b>`:`<span class="locked">${l.price} USD/m²</span>`}</td>
+      <td><span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${STATUS[l.status].cls}">${STATUS[l.status].label}</span></td>
+      <td class="pr-4 text-right text-xs font-bold brand">Xem ›</td>
+    </tr>`).join('');
+}
+function selectLot(code,scroll){
+  selected=code; const l=LOTS.find(x=>x.code===code);
+  document.querySelectorAll('.lot').forEach(el=>el.classList.toggle('selected',el.dataset.code===code));
+  document.getElementById('formContext').innerText=`Đang chọn: KCN Số 10 · Lô ${l.code} (${ha(l.area)})`;
+  document.getElementById('calcLotTag').innerText=l.code;
+  document.getElementById('lotPanel').innerHTML=`
+    ${l.img?`<img src="${l.img}" class="w-full h-36 object-cover object-top rounded-[8px] mb-3"/>`:`<div class="w-full h-24 rounded-[8px] mb-3 bg-[#f5f5f5] flex items-center justify-center text-xs text-[#6e6e73]">Ảnh chỉ lô đang cập nhật</div>`}
+    <div class="flex items-start justify-between"><div><div class="text-xs text-[#6e6e73]">Phân khu ${l.zone}</div><div class="text-xl font-extrabold text-[#B32B2F]">Lô ${l.code}</div></div><span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${STATUS[l.status].cls}">${STATUS[l.status].label}</span></div>
+    <div class="mt-3 grid grid-cols-2 gap-2 text-xs">
+      <div class="rounded-[7px] bg-[#f5f5f5] p-2.5"><div class="text-[#6e6e73]">Diện tích</div><div class="font-bold">${m2(l.area)} (${ha(l.area)})</div></div>
+      <div class="rounded-[7px] bg-[#f5f5f5] p-2.5"><div class="text-[#6e6e73]">Kích thước</div><div class="font-bold">${l.dim}</div></div>
+      <div class="rounded-[7px] bg-[#f5f5f5] p-2.5 col-span-2"><div class="text-[#6e6e73]">Mặt tiền</div><div class="font-bold">${l.front}</div></div>
+    </div>
+    ${l.note?`<div class="mt-2.5 text-xs text-[#6e6e73]">${l.note}</div>`:''}
+    <div class="mt-3 rounded-[8px] border border-[#e8e2e2] p-3">
+      <div class="text-[11px] text-[#6e6e73]">Đơn giá thuê lại đất</div>
+      ${loggedIn?`<div class="text-lg font-extrabold brand">${fmtLotPrice(l.price)}</div>`:`<div class="text-lg font-extrabold locked">${l.price} USD/m²</div><button onclick="toggleLogin()" class="mt-1 text-xs font-bold brand">🔒 Đăng nhập để xem giá</button>`}
+    </div>
+    <a href="#tu-van" class="mt-3 block text-center text-xs font-bold py-2.5 rounded-[7px] bg-[#B32B2F] text-white">Nhận tư vấn lô ${l.code}</a>`;
+  renderTable();
+  if(scroll) document.getElementById('lotMap').scrollIntoView({behavior:'smooth',block:'center'});
+}
+
+/* ================== DỰ TOÁN CHI PHÍ ================== */
+function syncLotToCalc(){ const l=LOTS.find(x=>x.code===selected)||LOTS[0]; document.getElementById('inArea').value=l.area; document.getElementById('inLandPrice').value=l.price; calcCost(); }
+function calcCost(){
+  const FX=25400, area=Math.max(0,+document.getElementById('inArea').value||0), landUSD=Math.max(0,+document.getElementById('inLandPrice').value||0), buildRatio=Math.min(70,Math.max(0,+document.getElementById('inBuildRatio').value||0))/100, buildPriceTr=Math.max(0,+document.getElementById('inBuildPrice').value||0), green=document.getElementById('inGreenCert').checked;
+  const erc=document.getElementById('ercBadge');
+  if(area>=15000){erc.className='text-[11px] font-bold px-2 py-0.5 rounded bg-[#e3f5ea] text-[#1f8a4c]';erc.innerText='✓ Đủ ĐK ≥ 1,5 ha: Miễn phí ERC/IRC';}
+  else{erc.className='text-[11px] font-bold px-2 py-0.5 rounded bg-[#fbeeee] text-[#B32B2F]';erc.innerText=`Thuê thêm ${(15000-area).toLocaleString('vi-VN')} m² để miễn ERC/IRC`;}
+  const totalLandUSD=area*landUSD, totalLandTy=(totalLandUSD*FX)/1e9, buildArea=area*buildRatio, totalBuildTy=(buildArea*buildPriceTr)/1000, totalCapexTy=totalLandTy+totalBuildTy;
+  const fmtTy=v=>v.toLocaleString('vi-VN',{minimumFractionDigits:2,maximumFractionDigits:2})+' Tỷ đ', fmtTr=v=>v.toLocaleString('vi-VN',{minimumFractionDigits:1,maximumFractionDigits:1})+' Tr đ';
+  document.getElementById('outTotalCapex').innerText=fmtTy(totalCapexTy); document.getElementById('outBuildArea').innerText=`Xưởng: ${Math.round(buildArea).toLocaleString('vi-VN')} m²`;
+  document.getElementById('outLandUSD').innerText='$'+totalLandUSD.toLocaleString('en-US'); document.getElementById('outLandVND').innerText=fmtTy(totalLandTy); document.getElementById('outBuildVND').innerText=fmtTy(totalBuildTy);
+  document.getElementById('pay1').innerText=fmtTy(totalLandTy*0.3); document.getElementById('pay2').innerText=fmtTy(totalLandTy*0.5); document.getElementById('pay3').innerText=fmtTy(totalLandTy*0.15); document.getElementById('pay4').innerText=fmtTy(totalLandTy*0.05);
+  const cw=+document.getElementById('cntWorker').value||0,sw=+document.getElementById('salWorker').value||0,ce=+document.getElementById('cntEng').value||0,se=+document.getElementById('salEng').value||0,cm=+document.getElementById('cntMgr').value||0,sm=+document.getElementById('salMgr').value||0;
+  const sumW=cw*sw,sumE=ce*se,sumM=cm*sm,totalSal=sumW+sumE+sumM;
+  document.getElementById('sumWorker').innerText=fmtTr(sumW); document.getElementById('sumEng').innerText=fmtTr(sumE); document.getElementById('sumMgr').innerText=fmtTr(sumM);
+  const logTr=(+document.getElementById('cnt20ft').value||0)*4.125+(+document.getElementById('cnt40ft').value||0)*4.510;
+  const waterTr=(+document.getElementById('volWater').value||0)*0.0146+(+document.getElementById('volWaste').value||0)*0.0135;
+  document.getElementById('outTotalStaff').innerText=`${cw+ce+cm} nhân sự`; document.getElementById('outSalaryMonth').innerText=fmtTr(totalSal);
+  document.getElementById('outLogMonth').innerText=fmtTr(logTr); document.getElementById('outWaterMonth').innerText=fmtTr(waterTr);
+  document.getElementById('outMonthlyOpex').innerText=fmtTr(totalSal+logTr+waterTr)+'/tháng';
+  document.getElementById('outMgmtYear').innerText=`Miễn ${green?3:1} năm đầu (sau: ${fmtTr((area*0.7*FX)/1e6)}/năm)`;
+}
+
+/* ================== ZOOM & LOGIN & I18N ================== */
+let scale=1;
+function zoom(f){ scale=Math.min(3,Math.max(1,scale*f)); const vbW=1000/scale, vbH=640/scale, l=selected?LOTS.find(x=>x.code===selected):null, cx=l?l.x+l.w/2:500, cy=l?l.y+l.h/2:320; document.getElementById('lotMap').setAttribute('viewBox',`${Math.max(0,Math.min(1000-vbW,cx-vbW/2))} ${Math.max(0,Math.min(640-vbH,cy-vbH/2))} ${vbW} ${vbH}`); }
+function resetZoom(){ scale=1; document.getElementById('lotMap').setAttribute('viewBox','0 0 1000 640'); }
+function toggleLogin(){ if(loggedIn){loggedIn=false;refreshGate();}else document.getElementById('loginModal').classList.remove('hidden'); }
+function closeLogin(){ document.getElementById('loginModal').classList.add('hidden'); }
+function doLogin(){ loggedIn=true; closeLogin(); refreshGate(); }
+function refreshGate(){
+  document.getElementById('loginBtn').innerText=loggedIn?'0912•••678 · Đăng xuất':'Đăng nhập';
+  document.getElementById('priceGateNote').innerHTML=loggedIn?'<span class="text-[#1f8a4c]">✓ Đã đăng nhập · đang hiện giá từng lô</span>':'🔒 Đăng nhập bằng SĐT để xem giá từng lô';
+  renderTable(); if(selected) selectLot(selected);
+}
+
+const I18N={
+  vi:{nav_legal:'Pháp lý',nav_overview:'Tổng quan',nav_infra:'Hạ tầng kỹ thuật',nav_industry:'Ngành nghề',nav_lots:'Phân khu & Quỹ lô',nav_cost:'Dự toán chi phí',hero_title:'KCN SỐ 10 – HƯNG YÊN'},
+  en:{nav_legal:'Legal',nav_overview:'Overview',nav_infra:'Infrastructure',nav_industry:'Industries',nav_lots:'Zoning & Lots',nav_cost:'Cost Estimator',hero_title:'HUNG YEN INDUSTRIAL PARK NO. 10'},
+  ko:{nav_legal:'법적 서류',nav_overview:'개요',nav_infra:'기반 시설',nav_industry:'유치 업종',nav_lots:'구역 및 필지',nav_cost:'투자비 계산',hero_title:'흥옌 제10 산업단지'},
+  zh:{nav_legal:'法律合规',nav_overview:'概况',nav_infra:'基础设施',nav_industry:'招商行业',nav_lots:'分区与地块',nav_cost:'成本测算',hero_title:'兴安省第10号工业园'}
+};
+document.querySelectorAll('#langSwitch button').forEach(b=>b.addEventListener('click',()=>{
+  const lang=b.dataset.lang;
+  document.querySelectorAll('#langSwitch button').forEach(x=>x.className='px-2 py-0.5 rounded '+(x===b?'bg-white text-[#1d1d1f] shadow-sm':'text-[#6e6e73]'));
+  document.querySelectorAll('[data-i18n]').forEach(el=>{const t=I18N[lang][el.dataset.i18n];if(t)el.innerText=t;});
+}));
+
+const secs=[...document.querySelectorAll('main section[id]')];
+window.addEventListener('scroll',()=>{let cur='';secs.forEach(s=>{if(window.scrollY+150>=s.offsetTop)cur=s.id;});document.querySelectorAll('.navlink').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));});
+
+renderLegalChecklist(); renderIndChips(); renderInd(); renderStatusChips(); renderZoneFilter(); drawMap(); selectLot('CN9.2'); calcCost();
+document.getElementById('syncTime').innerText=new Date().toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit'});
+</script>
+</body>
+</html>
